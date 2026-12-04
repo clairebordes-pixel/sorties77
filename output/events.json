@@ -90,16 +90,6 @@
     "image_url": ""
   },
   {
-    "date": "2026-10-03",
-    "time": "20h00",
-    "title": "PAR LA BILLETTERIE EN LIGNE Achetez vos billets sur Weezevent en quelques clics",
-    "type": "spectacle",
-    "venue": "Pôle culturel Michel-Legrand",
-    "city": "Noisiel",
-    "source_url": "https://my.weezevent.com/el-spectacolo ",
-    "image_url": ""
-  },
-  {
     "date": "2026-10-04",
     "time": "15h00",
     "title": "Mulan",
@@ -458,26 +448,6 @@
     "city": "Montévrain",
     "source_url": "https://billetterie-coeurdescene.tickandlive.com/reserver/les-parents-viennent-de-mars-chez-maman-30/154785",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Les-parents-viennent-de-mars.png"
-  },
-  {
-    "date": "2026-12-03",
-    "time": "14h00",
-    "title": "Atelier taïso et nutrition",
-    "type": "atelier",
-    "venue": "Résidence intergénérationnelle",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/348b0fa5-00be-4d1f-94ca-1fdd63c2580f/atelier-taiso-et-nutrition",
-    "image_url": "https://collegien.fr/s/agenda/1706f191d760c78dfcec5012e43b6714/gettyimages-1396052053-1788343341-resize-1796120561-resize.jpg"
-  },
-  {
-    "date": "2026-12-03",
-    "time": "21h00",
-    "title": "David Sun Dans Titi",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/david-sun-dans-titi-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/10/Capture-decran-2025-10-29-165247-1.png"
   },
   {
     "date": "2026-12-04",
@@ -2758,6 +2728,16 @@
     "city": "Serris",
     "source_url": "https://billetterie.seetickets.fr/blandine-lehout-la-vie-de-ta-mere-ferme-des-communes-serris-16-mai-2027-css5-velvilledeserris-pg101-ri11777421.html",
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/2/9/csm_affiche-tournee-hd_03010ea56c.jpg"
+  },
+  {
+    "date": "2027-05-17",
+    "time": "",
+    "title": "Chantier de jardinage RU/ENG  — Mai 2027",
+    "type": "atelier",
+    "venue": "Le Moulin Jaune",
+    "city": "Crécy-la-Chapelle",
+    "source_url": "https://www.billetweb.fr/shop.php?event=jardinage-mj-mai2027&multi=33459&color=e3bd00&from_multi=1",
+    "image_url": "https://www.billetweb.fr/files/event/150/1499827.jpg"
   },
   {
     "date": "2027-05-20",

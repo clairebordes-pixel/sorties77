@@ -450,66 +450,6 @@
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Les-parents-viennent-de-mars.png"
   },
   {
-    "date": "2026-12-04",
-    "time": "17h45",
-    "title": "Soirée INTERGÉNÉRATIONNEL - Batman escape",
-    "type": "spectacle",
-    "venue": "Club",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/0cdf2700-2202-453a-93d3-b91932f9b6b7/atelier-intergenerationnel-escape-game",
-    "image_url": "https://collegien.fr/s/agenda/a9986cb066812f440bc2bb6e3c13696c/1920x400-1795535295-resize.jpg"
-  },
-  {
-    "date": "2026-12-04",
-    "time": "19h00",
-    "title": "Café des parents - Divergences parentales",
-    "type": "spectacle",
-    "venue": "Fabrique citoyenne",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/6cd4f969-ba6d-4617-a115-a45764f6233f/divergences-parentales",
-    "image_url": "https://collegien.fr/s/agenda/42a6845a557bef704ad8ac9cb4461d43/gettyimages-1044468834-1-1788346762-resize.jpg"
-  },
-  {
-    "date": "2026-12-04",
-    "time": "9h30",
-    "title": "DISTRIBUTION DES COLIS DE FIN D’ANNÉE - petit déjeuner",
-    "type": "atelier",
-    "venue": "Fabrique citoyenne",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/c360bd98-52fc-4fd1-b8ab-90db763bb137/distribution-des-colis-de-fin-dannee-petit-dejeuner",
-    "image_url": "https://collegien.fr/s/agenda/efd7e9ed0e5e694ba6df444d84dfa37d/photo-colis-seniors-1788354916-resize.jpg"
-  },
-  {
-    "date": "2026-12-04",
-    "time": "20h00",
-    "title": "2L+Juste Shani+Chorale Sauvage",
-    "type": "concert",
-    "venue": "File7",
-    "city": "Magny-le-Hongre",
-    "source_url": "https://www.file7.com/fr/programme/programme/04-12-2026-20h00-2l-juste-shani-chorale-sauvage.html",
-    "image_url": "https://www.file7.com/wmedias/original/zz_-_2L_JUSTE_SHANI-440x340.png"
-  },
-  {
-    "date": "2026-12-04",
-    "time": "20h30",
-    "title": "Frères",
-    "type": "spectacle",
-    "venue": "La Ferme Corsange",
-    "city": "Bailly-Romainvilliers",
-    "source_url": "https://www.vostickets.net/billet?id=LA_FERME_CORSANGE",
-    "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/32831/images/20260610170606814.webp"
-  },
-  {
-    "date": "2026-12-04",
-    "time": "21h00",
-    "title": "Marie A Tout Prix",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/marie-a-tout-prix/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/matp-2.jpeg"
-  },
-  {
     "date": "2026-12-05",
     "time": "14h00",
     "title": "Atelier répare tout",
@@ -528,16 +468,6 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/5f69e591-a23e-49a2-bcd1-cff6c193fe5e/atelier-numerique-theme-au-choix",
     "image_url": "https://collegien.fr/s/agenda/4ea6a546c19499318091a9df40a13181/gettyimages-1276435469-1788278029-resize.jpg"
-  },
-  {
-    "date": "2026-12-05",
-    "time": "10h00",
-    "title": "Écoute moi - Ateliers ados et parents",
-    "type": "spectacle",
-    "venue": "Fabrique citoyenne",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/4eeef7f7-cf22-4748-a16d-838ba594945e/ecoute-moi-ateliers-ados-et-parents",
-    "image_url": "https://collegien.fr/s/agenda/353de26971b93af88da102641069b440/gettyimages-2206258275-1788340633-resize.jpg"
   },
   {
     "date": "2026-12-05",
@@ -568,26 +498,6 @@
     "city": "Chelles",
     "source_url": "https://www.lescuizines.fr/events/odyssee-ouaistephane-elisa-do-brasil/",
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/06/dhiwagaran-parthiban-pFuDLZsTQAQ-unsplash-scaled-e1788863529679-250x250.jpg"
-  },
-  {
-    "date": "2026-12-05",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-8/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2026-12-05",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-9/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
   },
   {
     "date": "2026-12-06",
@@ -930,6 +840,16 @@
     "image_url": "https://we-welcome.fr/wp-content/uploads/2025/06/Copie-de-AFFICHES-3-1.png"
   },
   {
+    "date": "2026-12-16",
+    "time": "19h30",
+    "title": "Esprit Comedy Club",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/esprit-comedy-club/",
+    "image_url": ""
+  },
+  {
     "date": "2026-12-17",
     "time": "14h30",
     "title": "Jazz Entertainment",
@@ -1128,6 +1048,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://we-welcome.fr/reservation/baisers-coquillages-et-crustaces/",
     "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Baisers-coquillages-et-crustaces.jpg"
+  },
+  {
+    "date": "2027-01-09",
+    "time": "15h00",
+    "title": "Voeux Aux Romainvillersois",
+    "type": "spectacle",
+    "venue": "La Ferme Corsange",
+    "city": "Bailly-Romainvilliers",
+    "source_url": "https://www.vostickets.net/billet?id=LA_FERME_CORSANGE",
+    "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/34976/images/20261204144135130.webp"
   },
   {
     "date": "2027-01-09",

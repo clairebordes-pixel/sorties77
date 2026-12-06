@@ -451,26 +451,6 @@
   },
   {
     "date": "2026-12-05",
-    "time": "14h00",
-    "title": "Atelier répare tout",
-    "type": "atelier",
-    "venue": "Fabrique citoyenne",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/0bebaf8f-f1f2-4368-8992-d61aed872686/atelier-repare-tout",
-    "image_url": "https://collegien.fr/s/agenda/a081cab429ff7a3b96e0a07319f1049e/gettyimages-615281154-1796202944-resize.jpg"
-  },
-  {
-    "date": "2026-12-05",
-    "time": "14h00",
-    "title": "Atelier numérique : Thème au choix",
-    "type": "atelier",
-    "venue": "Fabrique citoyenne",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/5f69e591-a23e-49a2-bcd1-cff6c193fe5e/atelier-numerique-theme-au-choix",
-    "image_url": "https://collegien.fr/s/agenda/4ea6a546c19499318091a9df40a13181/gettyimages-1276435469-1788278029-resize.jpg"
-  },
-  {
-    "date": "2026-12-05",
     "time": "",
     "title": "Le Train de Noël (Dodo et Rémi)",
     "type": "spectacle",
@@ -488,26 +468,6 @@
     "city": "Serris",
     "source_url": "https://billetterie.seetickets.fr/mathieu-stepson-ferme-des-communes-serris-05-decembre-2026-css5-velvilledeserris-pg101-ri11776215.html",
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/6/b/csm_MathieuStepson_NouvelleAffiche40x60_Neutre_b001d04acb.jpg"
-  },
-  {
-    "date": "2026-12-05",
-    "time": "",
-    "title": "Nuit électro",
-    "type": "concert",
-    "venue": "Les Cuizines",
-    "city": "Chelles",
-    "source_url": "https://www.lescuizines.fr/events/odyssee-ouaistephane-elisa-do-brasil/",
-    "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/06/dhiwagaran-parthiban-pFuDLZsTQAQ-unsplash-scaled-e1788863529679-250x250.jpg"
-  },
-  {
-    "date": "2026-12-06",
-    "time": "10h30",
-    "title": "Le Noel De Falabulle",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/le-noel-de-falabulle-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/Le_Noel_de_Falabulle_affiche.002-Moyenne.jpeg"
   },
   {
     "date": "2026-12-07",

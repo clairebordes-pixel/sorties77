@@ -470,26 +470,6 @@
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/6/b/csm_MathieuStepson_NouvelleAffiche40x60_Neutre_b001d04acb.jpg"
   },
   {
-    "date": "2026-12-07",
-    "time": "",
-    "title": "Côte à côte (jusqu'au 08/12)",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/cote-a-cote",
-    "image_url": "https://medias.artishoc.coop/fdb/cC-2GHDI6dOCqKE23V0ainTpIussBYg7Qy-oh2yjV4g/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXhOek0wIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--8bffbbe76fe22e283700cd7c4f19205d39e684d5034da9cf9bf3c8f6e1d55e6e/60c7d3032bb7/damien-bourletsis-copie.jpg"
-  },
-  {
-    "date": "2026-12-08",
-    "time": "10h00",
-    "title": "Tournée des cantines : LUAZÓ",
-    "type": "concert",
-    "venue": "File7",
-    "city": "Magny-le-Hongre",
-    "source_url": "https://www.file7.com/fr/programme/programme/08-12-2026-10h00-tournee-des-cantines-luazo.html",
-    "image_url": "https://file7.com/wmedias/original/luazocouv-low-440x340.png"
-  },
-  {
     "date": "2026-12-09",
     "time": "15h00",
     "title": "Atelier familles",
@@ -528,6 +508,16 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/ba94d342-dd21-4f69-8495-15a826c78936/atelier-patchwork",
     "image_url": "https://collegien.fr/s/agenda/2eb5657d37f474e4c4cf01e4882b8962/photo-patchwork-1788269968-resize.jpg"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "10h00",
+    "title": "Tournée des cantines : LUAZÓ",
+    "type": "concert",
+    "venue": "File7",
+    "city": "Magny-le-Hongre",
+    "source_url": "https://www.file7.com/fr/programme/programme/10-12-2026-10h00-tournee-des-cantines-luazo.html",
+    "image_url": "https://file7.com/wmedias/original/luazocouv-low-440x340.png"
   },
   {
     "date": "2026-12-10",
@@ -578,16 +568,6 @@
     "city": "Chelles",
     "source_url": "https://www.lescuizines.fr/events/the-inspector-cluzo-2026/",
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/04/TIC_PRESS_2_PHOTO_cCyrilleVidal-250x250.jpg"
-  },
-  {
-    "date": "2026-12-11",
-    "time": "15h30",
-    "title": "Jazz Entertainment",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/jazz-entertainment/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Jazz-entertainment.png"
   },
   {
     "date": "2026-12-12",
@@ -998,6 +978,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://we-welcome.fr/reservation/baisers-coquillages-et-crustaces/",
     "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Baisers-coquillages-et-crustaces.jpg"
+  },
+  {
+    "date": "2027-01-09",
+    "time": "16h00",
+    "title": "KiLLT - Mauvaise pichenette !",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/killt-mauvaise-pichenette",
+    "image_url": "https://medias.artishoc.coop/fdb/WIkg1FIfVIlUTOstJ6UdNtVVztbpWaE48VVSYjeO8o8/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTVPRGMzIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--45afb5c7a59d4187f5f3ce4f2a17efd0978416af479176e3ceae919fa54fb070/7a19404a4757/250128_rdl_0223.png"
   },
   {
     "date": "2027-01-09",
@@ -1961,6 +1951,16 @@
   },
   {
     "date": "2027-03-12",
+    "time": "20h00",
+    "title": "Fan-club : Nayra+Morgan",
+    "type": "concert",
+    "venue": "File7",
+    "city": "Magny-le-Hongre",
+    "source_url": "https://www.file7.com/fr/programme/programme/12-03-2027-20h00-fan-club-nayra-morgan.html",
+    "image_url": "https://www.file7.com/wmedias/original/NAYRA__MORGAN-440x340.png"
+  },
+  {
+    "date": "2027-03-12",
     "time": "20h30",
     "title": "L'art du couple",
     "type": "spectacle",
@@ -1968,6 +1968,16 @@
     "city": "Montévrain",
     "source_url": "https://billetterie-coeurdescene.tickandlive.com/reserver/lart-du-couple-70/159769",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Lart-du-couple.png"
+  },
+  {
+    "date": "2027-03-13",
+    "time": "16h00",
+    "title": "Goûter-concert : McAnuff Family & The Ligerians",
+    "type": "concert",
+    "venue": "File7",
+    "city": "Magny-le-Hongre",
+    "source_url": "https://www.file7.com/fr/programme/programme/13-03-2027-16h00-gouter-concert-mcanuff-family-the-ligerians.html",
+    "image_url": "https://www.file7.com/wmedias/original/McAnuff_Family_2_1-440x340.jpg"
   },
   {
     "date": "2027-03-13",

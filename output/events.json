@@ -451,16 +451,6 @@
   },
   {
     "date": "2026-12-10",
-    "time": "14h30",
-    "title": "Atelier patchwork",
-    "type": "atelier",
-    "venue": "Fabrique citoyenne",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/ba94d342-dd21-4f69-8495-15a826c78936/atelier-patchwork",
-    "image_url": "https://collegien.fr/s/agenda/2eb5657d37f474e4c4cf01e4882b8962/photo-patchwork-1788269968-resize.jpg"
-  },
-  {
-    "date": "2026-12-10",
     "time": "10h00",
     "title": "Tournée des cantines : LUAZÓ",
     "type": "concert",
@@ -468,16 +458,6 @@
     "city": "Magny-le-Hongre",
     "source_url": "https://www.file7.com/fr/programme/programme/10-12-2026-10h00-tournee-des-cantines-luazo.html",
     "image_url": "https://file7.com/wmedias/original/luazocouv-low-440x340.png"
-  },
-  {
-    "date": "2026-12-10",
-    "time": "14h00",
-    "title": "Atelier taïso et nutrition",
-    "type": "atelier",
-    "venue": "Résidence intergénérationnelle",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/3c0c0650-b770-45d3-ae01-b619417f2bfb/atelier-taiso-et-nutrition",
-    "image_url": "https://collegien.fr/s/agenda/2bb0502c80b7432eee4c5847a5fd077b/gettyimages-1396052053-1788343341-resize-1796120645-resize.jpg"
   },
   {
     "date": "2026-12-10",
@@ -2228,6 +2208,16 @@
     "city": "Chelles",
     "source_url": "https://www.lescuizines.fr/events/yarol-poupaud/",
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/10/13112019-PB131265-1-250x250.jpg"
+  },
+  {
+    "date": "2027-04-24",
+    "time": "11h30",
+    "title": "Finale Du Tremplin #77",
+    "type": "concert",
+    "venue": "File7",
+    "city": "Magny-le-Hongre",
+    "source_url": "https://www.file7.com/fr/programme/programme/24-04-2027-11h30-finale-du-tremplin-77.html",
+    "image_url": "https://www.file7.com/wmedias/original/STORY_Tremplin_27_1080X1920p_2-440x340.jpg"
   },
   {
     "date": "2027-04-24",

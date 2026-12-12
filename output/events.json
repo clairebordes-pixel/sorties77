@@ -490,96 +490,6 @@
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/763.gif"
   },
   {
-    "date": "2026-12-11",
-    "time": "",
-    "title": "The Inspector Cluzo",
-    "type": "concert",
-    "venue": "Les Cuizines",
-    "city": "Chelles",
-    "source_url": "https://www.lescuizines.fr/events/the-inspector-cluzo-2026/",
-    "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/04/TIC_PRESS_2_PHOTO_cCyrilleVidal-250x250.jpg"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14h00",
-    "title": "Atelier couture - mini chaussettes de noël",
-    "type": "atelier",
-    "venue": "Fabrique citoyenne",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/6dba60c8-6ab3-48a2-a615-c0a861b254ac/atelier-couture-mini-chaussettes-de-noel",
-    "image_url": "https://collegien.fr/s/agenda/e27a949795bbe863f31c3b79a2686770/photo-couture-1788269698-resize.jpg"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "10h00",
-    "title": "Atelier jardin de la Fabrique",
-    "type": "atelier",
-    "venue": "Fabrique citoyenne",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/9b8a3b7f-2e9f-457f-9001-e9033013191f/atelier-jardin-de-la-fabrique",
-    "image_url": "https://collegien.fr/s/agenda/765d5fb115a9f6a3e0b23b80a5b2e4c4/photo-potager-1788270422-resize.jpg"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14h00",
-    "title": "Festival Tout'Ouïe 2026",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/festival-toutouie-2026",
-    "image_url": "https://medias.artishoc.coop/fdb/4ht2Xm4l9uw81CnDL4MUYA5YWEJDW_q4bVMi1ONKsY8/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXdNek0yIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--1ea1ca4bf9584ea8c44bc959318d46d701a150203c87f19df420c9680425d8c6/32a4a6c1ebc7/2025-12-13_tout-ouie_fdb_thierry-guillaume_selec-096.jpg"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14h00",
-    "title": "#Hashtag Déclic",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/hashtag-declic",
-    "image_url": "https://medias.artishoc.coop/fdb/5LXwSl9AyVtXzLwuDRtjjtnUOPD_XUmBZDzxs4YgdeU/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOekE1IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--f996106b20119ac060b71fa2dbd57658e6ecf7546e08c121c57b8025a9f11fca/2fb263c2d82c/hashtag-declic-michele-crosera-fondazione-teatro-la-fenice-di-venezia-03.jpg"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14h30",
-    "title": "LUMINO",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/lumino",
-    "image_url": "https://medias.artishoc.coop/fdb/sOnAw1ho08Xjn2jdfzDXBpCRyhE000tptwWMwG-EGmc/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOelV3IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--3106a72c592eafa0793ac8c644ccc59a0cb929f5e6d56218626a9f7af32d5a4b/fc48ee0c6489/251214_comedieclfd_playtimekids_web_223.jpg"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15h00",
-    "title": "Mini-Maxi",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/mini-maxi",
-    "image_url": "https://medias.artishoc.coop/fdb/lTqHnIONud8twHLeJAY7HJR26pv4ZQq5vq4vWGFikbo/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOek0wIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--df7d4b2153d7e664717dd03856359548121534ec16951da78b8a7a331951d620/eaff9cf4cb8e/mini-1-credit-lorianne-torlasco.jpg"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15h00",
-    "title": "Village curieux 2026",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/village-curieux-2026",
-    "image_url": "https://medias.artishoc.coop/fdb/_--LsGEFIH47THf2iFs0LtgvNFvONu0u-5k4TChuhmA/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOelEwIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--f6defe1d6237d761570cf53458ae84ff7739921b3809674638b046f25a691ca2/601c0a987605/2025-12-13_tout-ouie_fdb_thierry-guillaume_selec-068.jpg"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "16h00",
-    "title": "Nuages",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/nuages",
-    "image_url": "https://medias.artishoc.coop/fdb/jTCIV2kBaOW9BLnDcU9wk0dFUPHClRMHVn7yDMe56Mc/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXhOek0xIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--ae5ed257393a763eade85986c6028ed9fee4d151c63845251fed3a638682ae6a/75585c028bba/nuages_live_-auditorium_de_seynod_3_hd.jpg"
-  },
-  {
     "date": "2026-12-12",
     "time": "13h00",
     "title": "77 Connexion #19",
@@ -601,22 +511,12 @@
   },
   {
     "date": "2026-12-12",
-    "time": "20h45",
-    "title": "CARMEN",
-    "type": "spectacle",
-    "venue": "La Courée",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/1cb24942-fc1b-47ab-a819-9791c53f99cd/carmen",
-    "image_url": "https://collegien.fr/s/agenda/892c3b1c6dccd52936e27cbd0ff683d6/bandeau-carmen-grand-bord-blanc-03-1790777661-resize.jpg"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "18h30",
+    "time": "21h00",
     "title": "Arnaud Demanche Nouveau Spectacle",
     "type": "spectacle",
     "venue": "We Welcome",
     "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/arnaud-demanche-nouveau-spectacle-2/",
+    "source_url": "https://we-welcome.fr/reservation/arnaud-demanche-nouveau-spectacle/",
     "image_url": "https://we-welcome.fr/wp-content/uploads/2026/01/Capture-decran-2026-06-25-141858.png"
   },
   {
@@ -1061,6 +961,16 @@
   },
   {
     "date": "2027-01-16",
+    "time": "20h30",
+    "title": "Amour, gloire et ciment !",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/amour-gloire-et-ciment",
+    "image_url": "https://medias.artishoc.coop/fdb/kQbRpUVEKhESg_LLuNmM1rlMBZN_liwIOGyI16m4-9M/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOelkwIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--c767d4617e7a1895c4b0d45be35dc60c893517273047d79bea8fe5349c0f9195/53e9f38cfa3d/260903_rdl_0361.jpg"
+  },
+  {
+    "date": "2027-01-16",
     "time": "11h00",
     "title": "Atelier MAO : Comment faire une maquette",
     "type": "atelier",
@@ -1158,6 +1068,16 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=767",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/767.gif"
+  },
+  {
+    "date": "2027-01-22",
+    "time": "20h30",
+    "title": "Rodrigo Cuevas",
+    "type": "concert",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/rodrigo-cuevas",
+    "image_url": "https://medias.artishoc.coop/fdb/3lkJZNR8AwSlfUo4r_0nvXkO2tHXYntkWQlzgfARLA0/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXdNelF3IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--0db974bc83d204787ef0952fa1f8b430636030e56bbdc6b5cfcc3068b2b58bd8/887c7f55233c/naysemeya-_-estrenobellezaaviles-33-2.jpg"
   },
   {
     "date": "2027-01-22",
@@ -1341,6 +1261,16 @@
   },
   {
     "date": "2027-01-30",
+    "time": "16h30",
+    "title": "Circus Remake",
+    "type": "cirque",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/circus-remake",
+    "image_url": "https://medias.artishoc.coop/fdb/34aP1VzeYcxVwT7WgFKgdLDfaGZjdVlJo6tzEZDU4Pg/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOemN4IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--f1c678963877c698c545cace8267501cc2c7cab50ac24343b892a17003d0a62e/8272c651c4f6/circus-remake-studio-cui-cui-aude-boissaye.jpg"
+  },
+  {
+    "date": "2027-01-30",
     "time": "10h30",
     "title": "Super Week-end Kidz : Nuages",
     "type": "spectacle",
@@ -1398,6 +1328,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-12/",
     "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
+    "date": "2027-02-03",
+    "time": "20h30",
+    "title": "LA LETTRE",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/la-lettre",
+    "image_url": "https://medias.artishoc.coop/fdb/26xoBAUaXkfg7gK6SHFr8wQ-Xrd0sz-W0A1zIvD5pnM/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTVPVGd3IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--6f44bbac26b5bbfb52719bed530d7724a0179235802a3f7f0783fb02527702d0/f75294c283c4/351506_67d411d77e335.png"
   },
   {
     "date": "2027-02-03",
@@ -1618,6 +1558,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/generic/comptines.png"
+  },
+  {
+    "date": "2027-02-24",
+    "time": "20h30",
+    "title": "May B",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/may-b",
+    "image_url": "https://medias.artishoc.coop/fdb/haF_nmeRx3QcukKqm0jWRjV3xMoHouxUVFkMOhy9bYY/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXhOek0zIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--468d97109872e08d215da74d40da983a9b7a9461d5499dda028b4cd512964c1b/68db1ff87dfa/mayb3_hervederoo-2-copie.jpg"
   },
   {
     "date": "2027-02-24",

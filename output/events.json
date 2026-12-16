@@ -100,16 +100,6 @@
     "image_url": ""
   },
   {
-    "date": "2026-10-03",
-    "time": "20h00",
-    "title": "PAR LA BILLETTERIE EN LIGNE Achetez vos billets sur Weezevent en quelques clics",
-    "type": "spectacle",
-    "venue": "Pôle culturel Michel-Legrand",
-    "city": "Noisiel",
-    "source_url": "https://my.weezevent.com/el-spectacolo ",
-    "image_url": ""
-  },
-  {
     "date": "2026-10-04",
     "time": "15h00",
     "title": "Mulan",
@@ -531,16 +521,6 @@
   },
   {
     "date": "2026-12-16",
-    "time": "10h15",
-    "title": "Pratique de l’IA, venez essayer plusieurs intelligences artificielles !",
-    "type": "atelier",
-    "venue": "Fabrique citoyenne",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/65fc707a-9c80-4029-b348-9f138d5b11e2/pratique-de-lia-venez-essayer-plusieurs-intelligences-artificielles",
-    "image_url": "https://collegien.fr/s/agenda/09b69adcd7cbae914c6204984097d2da/gettyimages-1276435469-1788277419-resize.jpg"
-  },
-  {
-    "date": "2026-12-16",
     "time": "20h30",
     "title": "D'autres familles que la mienne",
     "type": "spectacle",
@@ -561,23 +541,13 @@
   },
   {
     "date": "2026-12-16",
-    "time": "10h30",
-    "title": "Le Pere Noel Est Enrhume",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/le-pere-noel-est-enrhume-11/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/06/Copie-de-AFFICHES-3-1.png"
-  },
-  {
-    "date": "2026-12-16",
     "time": "19h30",
     "title": "Esprit Comedy Club",
     "type": "spectacle",
     "venue": "We Welcome",
     "city": "Lagny-sur-Marne",
     "source_url": "https://we-welcome.fr/reservation/esprit-comedy-club/",
-    "image_url": ""
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/12/affiche-datee-spectacles-1.png"
   },
   {
     "date": "2026-12-17",
@@ -1520,6 +1490,16 @@
     "image_url": "https://we-welcome.fr/wp-content/uploads/2025/05/nina_azoulai_1726823093-compressed.jpg"
   },
   {
+    "date": "2027-02-19",
+    "time": "20h00",
+    "title": "À Vous Les Studios #1",
+    "type": "concert",
+    "venue": "File7",
+    "city": "Magny-le-Hongre",
+    "source_url": "https://www.file7.com/fr/programme/programme/19-02-2027-20h00-a-vous-les-studios-1.html",
+    "image_url": "https://www.file7.com/wmedias/original/close-up-microphone-concert-stage-with-beautiful-lighting-440x340.jpg"
+  },
+  {
     "date": "2027-02-20",
     "time": "14h00",
     "title": "Rencontre : Le Management 2.0",
@@ -1778,6 +1758,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/lagnySurMarne_charlesVanel/the-loop.png"
+  },
+  {
+    "date": "2027-03-05",
+    "time": "20h00",
+    "title": "À Vous Les Studios #2",
+    "type": "concert",
+    "venue": "File7",
+    "city": "Magny-le-Hongre",
+    "source_url": "https://www.file7.com/fr/programme/programme/05-03-2027-20h00-a-vous-les-studios-2.html",
+    "image_url": "https://www.file7.com/wmedias/original/close-up-microphone-concert-stage-with-beautiful-lighting-440x340.jpg"
   },
   {
     "date": "2027-03-05",

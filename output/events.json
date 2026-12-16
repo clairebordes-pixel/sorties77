@@ -1,5 +1,15 @@
 [
   {
+    "date": "0207-03-20",
+    "time": "",
+    "title": "\"Winter Story\"",
+    "type": "concert",
+    "venue": "Les Cuizines",
+    "city": "Chelles",
+    "source_url": "https://www.lescuizines.fr/events/winter-story-le-cine-concert/",
+    "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/12/6c73ec83f4724eb0a797a88cf9827f99.full_.image_-250x250.jpg"
+  },
+  {
     "date": "2026-09-18",
     "time": "20h30",
     "title": "Smile",
@@ -87,6 +97,16 @@
     "venue": "La Ferme des Communes",
     "city": "Serris",
     "source_url": "https://billetterie.seetickets.fr/ma-famille-en-or-ferme-des-communes-serris-03-octobre-2026-css5-velvilledeserris-pg101-ri11776181.html",
+    "image_url": ""
+  },
+  {
+    "date": "2026-10-03",
+    "time": "20h00",
+    "title": "PAR LA BILLETTERIE EN LIGNE Achetez vos billets sur Weezevent en quelques clics",
+    "type": "spectacle",
+    "venue": "Pôle culturel Michel-Legrand",
+    "city": "Noisiel",
+    "source_url": "https://my.weezevent.com/el-spectacolo ",
     "image_url": ""
   },
   {
@@ -800,6 +820,16 @@
     "image_url": ""
   },
   {
+    "date": "2027-01-09",
+    "time": "21h00",
+    "title": "Paris Comedy Club",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/paris-comedy-club-13/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/09/Capture-decran-2024-04-18-a-20.10.59-min.jpeg"
+  },
+  {
     "date": "2027-01-10",
     "time": "10h30",
     "title": "Droles De Cubes",
@@ -1120,6 +1150,16 @@
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/10/SITE-2-250x250.jpg"
   },
   {
+    "date": "2027-01-27",
+    "time": "21h00",
+    "title": "Daron Noir",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/daron-noir/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/Affiche-neutre_DaronNoir_2026-2.jpg"
+  },
+  {
     "date": "2027-01-28",
     "time": "19h00",
     "title": "Odyssée, la conférence musicale",
@@ -1372,11 +1412,11 @@
   {
     "date": "2027-02-06",
     "time": "20h00",
-    "title": "Pony Pony Run Run",
+    "title": "Pony Pony Run Run+Darwin Experience",
     "type": "concert",
     "venue": "File7",
     "city": "Magny-le-Hongre",
-    "source_url": "https://www.file7.com/fr/programme/programme/06-02-2027-20h00-pony-pony-run-run.html",
+    "source_url": "https://www.file7.com/fr/programme/programme/06-02-2027-20h00-pony-pony-run-run-darwin-experience.html",
     "image_url": "https://www.file7.com/wmedias/original/ZZZ_-_IMAGE_SITE_-_MAJ8-440x340.png"
   },
   {
@@ -1388,6 +1428,16 @@
     "city": "Coupvray",
     "source_url": "https://www.coupvray.fr/billetterie-de-latmosphere/",
     "image_url": "images/coupvray_lAtmosphere/comedy-club-fevrier.jpg"
+  },
+  {
+    "date": "2027-02-06",
+    "time": "21h00",
+    "title": "Paris Comedy Club",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/paris-comedy-club-14/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/09/Capture-decran-2024-04-18-a-20.10.59-min.jpeg"
   },
   {
     "date": "2027-02-09",
@@ -1811,6 +1861,16 @@
   },
   {
     "date": "2027-03-12",
+    "time": "18h00",
+    "title": "Masterclass avec Nayra : Artiste indépendante - créer sa voie",
+    "type": "atelier",
+    "venue": "File7",
+    "city": "Magny-le-Hongre",
+    "source_url": "https://www.file7.com/fr/programme/programme/12-03-2027-18h00-masterclass-avec-nayra-artiste-independante-creer-sa-voie.html",
+    "image_url": "https://file7.com/wmedias/original/PHOTO_PRESSE_1-440x340.jpg"
+  },
+  {
+    "date": "2027-03-12",
     "time": "20h00",
     "title": "Fan-club : Nayra+Morgan",
     "type": "concert",
@@ -1990,6 +2050,16 @@
     "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/32822/images/20260610171926961.webp"
   },
   {
+    "date": "2027-03-25",
+    "time": "",
+    "title": "Oria",
+    "type": "concert",
+    "venue": "Les Cuizines",
+    "city": "Chelles",
+    "source_url": "https://www.lescuizines.fr/events/oria/",
+    "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/12/ORIA-c-ADELE-BOTERF-250x250.jpg"
+  },
+  {
     "date": "2027-03-26",
     "time": "20h30",
     "title": "Héritières",
@@ -2128,6 +2198,16 @@
     "city": "Montévrain",
     "source_url": "https://www.billetweb.fr/millesime-john-sulo",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/John-Sulo.png"
+  },
+  {
+    "date": "2027-04-02",
+    "time": "",
+    "title": "La Caravane Passe",
+    "type": "concert",
+    "venue": "Les Cuizines",
+    "city": "Chelles",
+    "source_url": "https://www.lescuizines.fr/events/la-caravane-passe/",
+    "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/12/LA-CARAVANE-PASSE-520-250x250.jpg"
   },
   {
     "date": "2027-04-03",
@@ -2438,6 +2518,16 @@
     "city": "Serris",
     "source_url": "https://billetterie.seetickets.fr/arnaud-tsamere-tous-contraints-ferme-des-communes-serris-14-mai-2027-css5-velvilledeserris-pg101-ri11777415.html",
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/3/0/csm_WEB-ARNAUD-TSAMERE-TOUS-CONTRAINTS-BD_e377252c83.jpg"
+  },
+  {
+    "date": "2027-05-14",
+    "time": "",
+    "title": "Balik",
+    "type": "concert",
+    "venue": "Les Cuizines",
+    "city": "Chelles",
+    "source_url": "https://www.lescuizines.fr/events/balik/",
+    "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/12/PRESSKIT1-©Alex-Sorin-bd-250x250.jpg"
   },
   {
     "date": "2027-05-15",

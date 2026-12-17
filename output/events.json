@@ -141,26 +141,6 @@
   },
   {
     "date": "2026-10-10",
-    "time": "",
-    "title": "Maïssane Alibrahimi (jusqu'au 24/01)",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/maissane-alibrahimi-abraz",
-    "image_url": "https://medias.artishoc.coop/fdb/-nB23yLpad7G3Sf79yTk4PrrznD8CPYTutAPwbV5XQY/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOVFk0IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--896b34d38f730a6408b99e84d01ec28d56707e99abd38256eca502482bedbab7/2aae092b1c3a/maissane_alibrahimi_cur_juliette_hage_abraz_2026_fermedubuisson_photo_emile_ouroumov-9.jpg"
-  },
-  {
-    "date": "2026-10-10",
-    "time": "",
-    "title": "Brandon Gercara (jusqu'au 24/01)",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/brandon-gercara",
-    "image_url": "https://medias.artishoc.coop/fdb/4hDZW-OcL7g9Inweylu_8daVpVtqvs-z1bFpIs_RydI/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOVGMxIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--0ac436faa41ab2e2399fb7b909c1e1aa9fe58763f194e51a4428b39860b14ec9/0e190432e0d7/salle_c_brandon_gercara_destin_vogoya_2026_fermedubuisson_photo_emile_ouroumov-5.jpg"
-  },
-  {
-    "date": "2026-10-10",
     "time": "20h30",
     "title": "José Cruz",
     "type": "spectacle",
@@ -218,16 +198,6 @@
     "city": "Noisiel",
     "source_url": "https://www.ville-noisiel.fr/2026/08/21/nouvelle-saison-culturelle-variee-accessible-familiale/",
     "image_url": ""
-  },
-  {
-    "date": "2026-10-21",
-    "time": "",
-    "title": "Ateliers en famille (jusqu'au 09/01)",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/ateliers-en-famille-brandon-maissane",
-    "image_url": "https://medias.artishoc.coop/fdb/2M8qJfOxh0rI8vuMgJd6okdUZrZjwut6vJURkAhToMY/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ETTBOVGd4IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--5c24783f1e8ec93f232fc33c134271e589a4bb6aad9797190be6475f8a8a97ce/3a6125b65cd5/ateliers-c-nina-de-castro-1.jpg"
   },
   {
     "date": "2026-10-22",
@@ -522,42 +492,12 @@
   {
     "date": "2026-12-16",
     "time": "20h30",
-    "title": "D'autres familles que la mienne",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/dautres-familles-que-la-mienne",
-    "image_url": "https://medias.artishoc.coop/fdb/EyzD4r9xbWuQYX-JtdLQdwfm-0L29gXO5wnZ449Kw4A/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXhOek0yIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--093e31e4cd787ed1a148576e9db0485fc9e07f810cfaf6159225aa195957ef7d/140b3112fab4/df_-danicabijeljac1-copie.jpg"
-  },
-  {
-    "date": "2026-12-16",
-    "time": "20h30",
     "title": "Salomé Gasselin – Le Cairn Consort (LBS)",
     "type": "concert",
     "venue": "Théâtre municipal",
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=764",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/764.gif"
-  },
-  {
-    "date": "2026-12-16",
-    "time": "19h30",
-    "title": "Esprit Comedy Club",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/esprit-comedy-club/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/12/affiche-datee-spectacles-1.png"
-  },
-  {
-    "date": "2026-12-17",
-    "time": "14h30",
-    "title": "Jazz Entertainment",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/jazz-entertainment-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Jazz-entertainment.png"
   },
   {
     "date": "2026-12-18",
@@ -568,16 +508,6 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/75b5f68b-1a6a-4908-86cf-92ad57f49804/decouverte-de-la-physiotherapie",
     "image_url": "https://collegien.fr/s/agenda/f3b7e5d3eb074cde5b76e26bc0fb5776/gettyimages-1200966280-1788270838-resize.jpg"
-  },
-  {
-    "date": "2026-12-18",
-    "time": "21h00",
-    "title": "Incident Voyageur",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/incident-voyageur/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/incidentvoy.png"
   },
   {
     "date": "2026-12-19",
@@ -610,36 +540,6 @@
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/07/finalllllllllll-250x250.jpg"
   },
   {
-    "date": "2026-12-19",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-9/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-10/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "15h00",
-    "title": "Lorange De Noel",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/lorange-de-noel-4/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/DP_LE28099Orange_de_NoC3ABl5B755D_1.jpg"
-  },
-  {
     "date": "2026-12-20",
     "time": "15h00",
     "title": "Choubidouwa",
@@ -650,86 +550,6 @@
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/8/1/csm_Affiche_choubi_neutre_3c8d09865a.jpg"
   },
   {
-    "date": "2026-12-20",
-    "time": "10h30",
-    "title": "Mouchette Sauve Noel",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/mouchette-sauve-noel-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/06/mouchette.jpeg"
-  },
-  {
-    "date": "2026-12-20",
-    "time": "17h00",
-    "title": "Ldanse Show De Fetes",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/ldanse-show-de-fetes/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/IMG_9486.jpeg"
-  },
-  {
-    "date": "2026-12-21",
-    "time": "10h30",
-    "title": "Mouchette Sauve Noel",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/mouchette-sauve-noel/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/06/mouchette.jpeg"
-  },
-  {
-    "date": "2026-12-21",
-    "time": "14h30",
-    "title": "Lorange De Noel",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/lorange-de-noel-5/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/DP_LE28099Orange_de_NoC3ABl5B755D_1.jpg"
-  },
-  {
-    "date": "2026-12-22",
-    "time": "10h30",
-    "title": "Mere Noel Et Le Grand Cerf",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/mere-noel-et-le-grand-cerf/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Affiche-mere-noel-grand-cerf-web-1-pdf.jpg"
-  },
-  {
-    "date": "2026-12-23",
-    "time": "10h30",
-    "title": "Le Pere Noel Est Enrhume",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/le-pere-noel-est-enrhume-13/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/06/Copie-de-AFFICHES-3-1.png"
-  },
-  {
-    "date": "2026-12-28",
-    "time": "10h30",
-    "title": "Stella Au Secours De Noel",
-    "type": "atelier",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/stella-au-secours-de-noel/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/affiche-datee-spectacles-5-1.png"
-  },
-  {
-    "date": "2026-12-29",
-    "time": "10h30",
-    "title": "La Nouvelle Chanson Du Pere Noel",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/la-nouvelle-chanson-du-pere-noel/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/AFFICHE-LA-NOUVELLE-CHANSON-DU-PERE-NOEL.jpg"
-  },
-  {
     "date": "2027-01-07",
     "time": "20h30",
     "title": "Macera",
@@ -738,16 +558,6 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=766",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/766.gif"
-  },
-  {
-    "date": "2027-01-09",
-    "time": "16h00",
-    "title": "KiLLT - Mauvaise pichenette !",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/killt-mauvaise-pichenette",
-    "image_url": "https://medias.artishoc.coop/fdb/WIkg1FIfVIlUTOstJ6UdNtVVztbpWaE48VVSYjeO8o8/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTVPRGMzIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--45afb5c7a59d4187f5f3ce4f2a17efd0978416af479176e3ceae919fa54fb070/7a19404a4757/250128_rdl_0223.png"
   },
   {
     "date": "2027-01-09",
@@ -790,56 +600,6 @@
     "image_url": ""
   },
   {
-    "date": "2027-01-09",
-    "time": "21h00",
-    "title": "Paris Comedy Club",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/paris-comedy-club-13/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/09/Capture-decran-2024-04-18-a-20.10.59-min.jpeg"
-  },
-  {
-    "date": "2027-01-10",
-    "time": "10h30",
-    "title": "Droles De Cubes",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/droles-de-cubes-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/Drole_de_cubes-1.jpeg"
-  },
-  {
-    "date": "2027-01-13",
-    "time": "09h30",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-22/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-01-13",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-24/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
-  },
-  {
-    "date": "2027-01-13",
-    "time": "14h30",
-    "title": "Musicals Kids",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/musicals-kids/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Musicals-kids-scaled.png"
-  },
-  {
     "date": "2027-01-14",
     "time": "20h30",
     "title": "Tristan Lopin, Partez sans moi je vous rejoins",
@@ -850,16 +610,6 @@
     "image_url": "images/lagnySurMarne_charlesVanel/tristan-lopin.png"
   },
   {
-    "date": "2027-01-14",
-    "time": "21h00",
-    "title": "Audrey Perrin",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/audrey-perrin/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/12/affiche-datee-spectacles-1-1.png"
-  },
-  {
     "date": "2027-01-15",
     "time": "",
     "title": "Spectacle – Le Manuel de la jeune mariée 1957",
@@ -868,16 +618,6 @@
     "city": "Saint-Thibault-des-Vignes",
     "source_url": "https://www.saintthibaultdesvignes.fr/spectacles/spectacle-le-manuel-de-la-jeune-mariee-1957/",
     "image_url": "https://www.saintthibaultdesvignes.fr/wp-content/uploads/2026/07/270115-ManuelJeuneMariee-spectacle26-27_Affiche-470x705.png"
-  },
-  {
-    "date": "2027-01-15",
-    "time": "20h00",
-    "title": "Yael Naim",
-    "type": "concert",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/yael-naim",
-    "image_url": "https://medias.artishoc.coop/fdb/uU8_i7EdQrEGFRewW0nCBLTszHuJNMxFBI7-0VuQk7E/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOell4IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--611df5303aa184060e4b091661d00082a2c3f210c20d44fd21b9ab20f93bc03c/7e7365a57abc/blue-1-fx-2.jpg"
   },
   {
     "date": "2027-01-15",
@@ -901,16 +641,6 @@
   },
   {
     "date": "2027-01-16",
-    "time": "20h30",
-    "title": "Amour, gloire et ciment !",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/amour-gloire-et-ciment",
-    "image_url": "https://medias.artishoc.coop/fdb/kQbRpUVEKhESg_LLuNmM1rlMBZN_liwIOGyI16m4-9M/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOelkwIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--c767d4617e7a1895c4b0d45be35dc60c893517273047d79bea8fe5349c0f9195/53e9f38cfa3d/260903_rdl_0361.jpg"
-  },
-  {
-    "date": "2027-01-16",
     "time": "11h00",
     "title": "Atelier MAO : Comment faire une maquette",
     "type": "atelier",
@@ -930,26 +660,6 @@
     "image_url": "images/coupvray_lAtmosphere/et-si-cetait-elle.jpg"
   },
   {
-    "date": "2027-01-16",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-10/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-01-16",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-11/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
-  },
-  {
     "date": "2027-01-17",
     "time": "15h00",
     "title": "Carmen",
@@ -960,16 +670,6 @@
     "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/32812/images/20260608162515957.webp"
   },
   {
-    "date": "2027-01-17",
-    "time": "10h30",
-    "title": "Pop Circus",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/pop-circus/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/popcircus-scaled.jpg"
-  },
-  {
     "date": "2027-01-20",
     "time": "10h00",
     "title": "Cine Junior",
@@ -978,16 +678,6 @@
     "city": "Bailly-Romainvilliers",
     "source_url": "https://www.vostickets.net/billet?id=LA_FERME_CORSANGE",
     "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/32826/images/20260610171129980.webp"
-  },
-  {
-    "date": "2027-01-20",
-    "time": "20h00",
-    "title": "Soiree Celibataire Speech For Love",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/soiree-celibataire-speech-for-love/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/11/Affiche-Soiree-Speech-for-Love-A3-5.png"
   },
   {
     "date": "2027-01-21",
@@ -1008,16 +698,6 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=767",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/767.gif"
-  },
-  {
-    "date": "2027-01-22",
-    "time": "20h30",
-    "title": "Rodrigo Cuevas",
-    "type": "concert",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/rodrigo-cuevas",
-    "image_url": "https://medias.artishoc.coop/fdb/3lkJZNR8AwSlfUo4r_0nvXkO2tHXYntkWQlzgfARLA0/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXdNelF3IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--0db974bc83d204787ef0952fa1f8b430636030e56bbdc6b5cfcc3068b2b58bd8/887c7f55233c/naysemeya-_-estrenobellezaaviles-33-2.jpg"
   },
   {
     "date": "2027-01-22",
@@ -1070,16 +750,6 @@
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/12/RNI-Films-IMG-175A6C40-2FDB-4E12-86EC-3A9BA3100B7B-250x250.jpeg"
   },
   {
-    "date": "2027-01-22",
-    "time": "21h00",
-    "title": "Bebe A Tout Prix",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/bebe-a-tout-prix/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/bb.png"
-  },
-  {
     "date": "2027-01-23",
     "time": "15h00",
     "title": "Écoute immersive de disque - THE DARK SIDE OF THE MOON DE PINK FLOYD",
@@ -1118,16 +788,6 @@
     "city": "Chelles",
     "source_url": "https://www.lescuizines.fr/events/mothers-cake-chest/",
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/10/SITE-2-250x250.jpg"
-  },
-  {
-    "date": "2027-01-27",
-    "time": "21h00",
-    "title": "Daron Noir",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/daron-noir/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/Affiche-neutre_DaronNoir_2026-2.jpg"
   },
   {
     "date": "2027-01-28",
@@ -1190,16 +850,6 @@
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Walt.png"
   },
   {
-    "date": "2027-01-29",
-    "time": "21h00",
-    "title": "Amant Malgre Lui",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/amant-malgre-lui/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/IMG_7398-2.jpg"
-  },
-  {
     "date": "2027-01-30",
     "time": "",
     "title": "Concert – AJC Urban Vibes",
@@ -1208,16 +858,6 @@
     "city": "Saint-Thibault-des-Vignes",
     "source_url": "https://www.saintthibaultdesvignes.fr/spectacles/concert-ajc-urban-vibes/",
     "image_url": "https://www.saintthibaultdesvignes.fr/wp-content/uploads/2026/07/270130-AJC-spectacle26-27_Affiche-470x705.png"
-  },
-  {
-    "date": "2027-01-30",
-    "time": "16h30",
-    "title": "Circus Remake",
-    "type": "cirque",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/circus-remake",
-    "image_url": "https://medias.artishoc.coop/fdb/34aP1VzeYcxVwT7WgFKgdLDfaGZjdVlJo6tzEZDU4Pg/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOemN4IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--f1c678963877c698c545cace8267501cc2c7cab50ac24343b892a17003d0a62e/8272c651c4f6/circus-remake-studio-cui-cui-aude-boissaye.jpg"
   },
   {
     "date": "2027-01-30",
@@ -1258,36 +898,6 @@
     "city": "Bailly-Romainvilliers",
     "source_url": "https://www.vostickets.net/billet?id=LA_FERME_CORSANGE",
     "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/35252/images/20261016085439547.webp"
-  },
-  {
-    "date": "2027-01-30",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-11/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-01-30",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-12/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
-  },
-  {
-    "date": "2027-02-03",
-    "time": "20h30",
-    "title": "LA LETTRE",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/la-lettre",
-    "image_url": "https://medias.artishoc.coop/fdb/26xoBAUaXkfg7gK6SHFr8wQ-Xrd0sz-W0A1zIvD5pnM/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTVPVGd3IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--6f44bbac26b5bbfb52719bed530d7724a0179235802a3f7f0783fb02527702d0/f75294c283c4/351506_67d411d77e335.png"
   },
   {
     "date": "2027-02-03",
@@ -1360,16 +970,6 @@
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/09/cTheo-Paul-Dufour-BD-e1788257028750-250x250.jpg"
   },
   {
-    "date": "2027-02-05",
-    "time": "21h00",
-    "title": "Baisers Coquillages Et Crustaces",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/baisers-coquillages-et-crustaces/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Baisers-coquillages-et-crustaces.jpg"
-  },
-  {
     "date": "2027-02-06",
     "time": "17h00",
     "title": "Dans Les Bacs - Avec Pony Pony Run Run",
@@ -1400,36 +1000,6 @@
     "image_url": "images/coupvray_lAtmosphere/comedy-club-fevrier.jpg"
   },
   {
-    "date": "2027-02-06",
-    "time": "21h00",
-    "title": "Paris Comedy Club",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/paris-comedy-club-14/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/09/Capture-decran-2024-04-18-a-20.10.59-min.jpeg"
-  },
-  {
-    "date": "2027-02-09",
-    "time": "21h00",
-    "title": "Djal Nouveau Spectacle En Rodage",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/djal-nouveau-spectacle-en-rodage/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/40x60_DJAL_RODAGE_WEB1.jpg"
-  },
-  {
-    "date": "2027-02-10",
-    "time": "21h00",
-    "title": "Djal Nouveau Spectacle En Rodage",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/djal-nouveau-spectacle-en-rodage-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/40x60_DJAL_RODAGE_WEB1.jpg"
-  },
-  {
     "date": "2027-02-11",
     "time": "20h30",
     "title": "Giselle (Grand Ballet de Kiev)",
@@ -1438,26 +1008,6 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/lagnySurMarne_charlesVanel/giselle.png"
-  },
-  {
-    "date": "2027-02-13",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-12/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-02-13",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-13/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
   },
   {
     "date": "2027-02-15",
@@ -1478,16 +1028,6 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/generic/concert-bar.png"
-  },
-  {
-    "date": "2027-02-18",
-    "time": "21h00",
-    "title": "Nina Azoulai",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/nina-azoulai/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/05/nina_azoulai_1726823093-compressed.jpg"
   },
   {
     "date": "2027-02-19",
@@ -1512,11 +1052,11 @@
   {
     "date": "2027-02-20",
     "time": "20h00",
-    "title": "A2H",
+    "title": "A2H+Haze Musazi",
     "type": "concert",
     "venue": "File7",
     "city": "Magny-le-Hongre",
-    "source_url": "https://www.file7.com/fr/programme/programme/20-02-2027-20h00-a2h.html",
+    "source_url": "https://www.file7.com/fr/programme/programme/20-02-2027-20h00-a2h-haze-musazi.html",
     "image_url": "https://www.file7.com/wmedias/original/zzzzz-A2H-440x340.png"
   },
   {
@@ -1538,36 +1078,6 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/generic/comptines.png"
-  },
-  {
-    "date": "2027-02-24",
-    "time": "20h30",
-    "title": "May B",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/may-b",
-    "image_url": "https://medias.artishoc.coop/fdb/haF_nmeRx3QcukKqm0jWRjV3xMoHouxUVFkMOhy9bYY/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXhOek0zIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--468d97109872e08d215da74d40da983a9b7a9461d5499dda028b4cd512964c1b/68db1ff87dfa/mayb3_hervederoo-2-copie.jpg"
-  },
-  {
-    "date": "2027-02-24",
-    "time": "09h30",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-23/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-02-24",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-25/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
   },
   {
     "date": "2027-02-25",
@@ -1608,16 +1118,6 @@
     "city": "Montévrain",
     "source_url": "https://www.billetweb.fr/millesime-mahe",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Mahe.png"
-  },
-  {
-    "date": "2027-02-26",
-    "time": "21h00",
-    "title": "Nuit Divresse",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/nuit-divresse-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/vz-5f9b3215-a932-4cc8-9dd4-83b1290dc33a-1.jpeg"
   },
   {
     "date": "2027-02-27",
@@ -1678,26 +1178,6 @@
     "city": "Montévrain",
     "source_url": "https://www.billetweb.fr/millesime-le-cid",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Le-CID.png"
-  },
-  {
-    "date": "2027-02-27",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-13/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-02-27",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-14/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
   },
   {
     "date": "2027-02-28",

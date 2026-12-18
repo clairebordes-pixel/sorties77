@@ -141,6 +141,26 @@
   },
   {
     "date": "2026-10-10",
+    "time": "",
+    "title": "Maïssane Alibrahimi (jusqu'au 24/01)",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/maissane-alibrahimi-abraz",
+    "image_url": "https://medias.artishoc.coop/fdb/-nB23yLpad7G3Sf79yTk4PrrznD8CPYTutAPwbV5XQY/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOVFk0IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--896b34d38f730a6408b99e84d01ec28d56707e99abd38256eca502482bedbab7/2aae092b1c3a/maissane_alibrahimi_cur_juliette_hage_abraz_2026_fermedubuisson_photo_emile_ouroumov-9.jpg"
+  },
+  {
+    "date": "2026-10-10",
+    "time": "",
+    "title": "Brandon Gercara (jusqu'au 24/01)",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/brandon-gercara",
+    "image_url": "https://medias.artishoc.coop/fdb/4hDZW-OcL7g9Inweylu_8daVpVtqvs-z1bFpIs_RydI/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOVGMxIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--0ac436faa41ab2e2399fb7b909c1e1aa9fe58763f194e51a4428b39860b14ec9/0e190432e0d7/salle_c_brandon_gercara_destin_vogoya_2026_fermedubuisson_photo_emile_ouroumov-5.jpg"
+  },
+  {
+    "date": "2026-10-10",
     "time": "20h30",
     "title": "José Cruz",
     "type": "spectacle",
@@ -198,6 +218,16 @@
     "city": "Noisiel",
     "source_url": "https://www.ville-noisiel.fr/2026/08/21/nouvelle-saison-culturelle-variee-accessible-familiale/",
     "image_url": ""
+  },
+  {
+    "date": "2026-10-21",
+    "time": "",
+    "title": "Ateliers en famille (jusqu'au 09/01)",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/ateliers-en-famille-brandon-maissane",
+    "image_url": "https://medias.artishoc.coop/fdb/2M8qJfOxh0rI8vuMgJd6okdUZrZjwut6vJURkAhToMY/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ETTBOVGd4IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--5c24783f1e8ec93f232fc33c134271e589a4bb6aad9797190be6475f8a8a97ce/3a6125b65cd5/ateliers-c-nina-de-castro-1.jpg"
   },
   {
     "date": "2026-10-22",
@@ -561,6 +591,16 @@
   },
   {
     "date": "2027-01-09",
+    "time": "16h00",
+    "title": "KiLLT - Mauvaise pichenette !",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/killt-mauvaise-pichenette",
+    "image_url": "https://medias.artishoc.coop/fdb/WIkg1FIfVIlUTOstJ6UdNtVVztbpWaE48VVSYjeO8o8/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTVPRGMzIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--45afb5c7a59d4187f5f3ce4f2a17efd0978416af479176e3ceae919fa54fb070/7a19404a4757/250128_rdl_0223.png"
+  },
+  {
+    "date": "2027-01-09",
     "time": "15h00",
     "title": "Voeux Aux Romainvillersois",
     "type": "spectacle",
@@ -621,6 +661,16 @@
   },
   {
     "date": "2027-01-15",
+    "time": "20h00",
+    "title": "Yael Naim",
+    "type": "concert",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/yael-naim",
+    "image_url": "https://medias.artishoc.coop/fdb/uU8_i7EdQrEGFRewW0nCBLTszHuJNMxFBI7-0VuQk7E/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOell4IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--611df5303aa184060e4b091661d00082a2c3f210c20d44fd21b9ab20f93bc03c/7e7365a57abc/blue-1-fx-2.jpg"
+  },
+  {
+    "date": "2027-01-15",
     "time": "",
     "title": "Yael Naim",
     "type": "concert",
@@ -638,6 +688,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/lagnySurMarne_charlesVanel/back-to-basics-vol-4.png"
+  },
+  {
+    "date": "2027-01-16",
+    "time": "20h30",
+    "title": "Amour, gloire et ciment !",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/amour-gloire-et-ciment",
+    "image_url": "https://medias.artishoc.coop/fdb/kQbRpUVEKhESg_LLuNmM1rlMBZN_liwIOGyI16m4-9M/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOelkwIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--c767d4617e7a1895c4b0d45be35dc60c893517273047d79bea8fe5349c0f9195/53e9f38cfa3d/260903_rdl_0361.jpg"
   },
   {
     "date": "2027-01-16",
@@ -698,6 +758,16 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=767",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/767.gif"
+  },
+  {
+    "date": "2027-01-22",
+    "time": "20h30",
+    "title": "Rodrigo Cuevas",
+    "type": "concert",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/rodrigo-cuevas",
+    "image_url": "https://medias.artishoc.coop/fdb/3lkJZNR8AwSlfUo4r_0nvXkO2tHXYntkWQlzgfARLA0/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXdNelF3IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--0db974bc83d204787ef0952fa1f8b430636030e56bbdc6b5cfcc3068b2b58bd8/887c7f55233c/naysemeya-_-estrenobellezaaviles-33-2.jpg"
   },
   {
     "date": "2027-01-22",
@@ -861,6 +931,16 @@
   },
   {
     "date": "2027-01-30",
+    "time": "16h30",
+    "title": "Circus Remake",
+    "type": "cirque",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/circus-remake",
+    "image_url": "https://medias.artishoc.coop/fdb/34aP1VzeYcxVwT7WgFKgdLDfaGZjdVlJo6tzEZDU4Pg/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNOemN4IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--f1c678963877c698c545cace8267501cc2c7cab50ac24343b892a17003d0a62e/8272c651c4f6/circus-remake-studio-cui-cui-aude-boissaye.jpg"
+  },
+  {
+    "date": "2027-01-30",
     "time": "10h30",
     "title": "Super Week-end Kidz : Nuages",
     "type": "spectacle",
@@ -898,6 +978,16 @@
     "city": "Bailly-Romainvilliers",
     "source_url": "https://www.vostickets.net/billet?id=LA_FERME_CORSANGE",
     "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/35252/images/20261016085439547.webp"
+  },
+  {
+    "date": "2027-02-03",
+    "time": "20h30",
+    "title": "LA LETTRE",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/la-lettre",
+    "image_url": "https://medias.artishoc.coop/fdb/26xoBAUaXkfg7gK6SHFr8wQ-Xrd0sz-W0A1zIvD5pnM/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTVPVGd3IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--6f44bbac26b5bbfb52719bed530d7724a0179235802a3f7f0783fb02527702d0/f75294c283c4/351506_67d411d77e335.png"
   },
   {
     "date": "2027-02-03",
@@ -1080,6 +1170,16 @@
     "image_url": "images/generic/comptines.png"
   },
   {
+    "date": "2027-02-24",
+    "time": "20h30",
+    "title": "May B",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/may-b",
+    "image_url": "https://medias.artishoc.coop/fdb/haF_nmeRx3QcukKqm0jWRjV3xMoHouxUVFkMOhy9bYY/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXhOek0zIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--468d97109872e08d215da74d40da983a9b7a9461d5499dda028b4cd512964c1b/68db1ff87dfa/mayb3_hervederoo-2-copie.jpg"
+  },
+  {
     "date": "2027-02-25",
     "time": "20h30",
     "title": "Jean-Romuald, un garçon de son âge",
@@ -1128,6 +1228,26 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/generic/contes-musique.png"
+  },
+  {
+    "date": "2027-02-27",
+    "time": "18h00",
+    "title": "LUX ou la petite fille qui avait peur du blanc",
+    "type": "spectacle",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/lux-petite-fille-peur-du-blanc",
+    "image_url": "https://medias.artishoc.coop/fdb/vfw-Zc3aDmM1SBMn3sQZ3qzk-yVETf8Y-rUgnRJwd7M/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNPRGt4IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--1d3daf8bd7ac1b318e516c935bf393dc46b8dc6583721fa587171d617c567613/433897c7c70c/ilaria-triolo-lux-grotte1.jpg"
+  },
+  {
+    "date": "2027-02-27",
+    "time": "18h45",
+    "title": "Mali Futur Live",
+    "type": "concert",
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/mali-futur-live",
+    "image_url": "https://medias.artishoc.coop/fdb/fKy8eHyKaUhIx3lisXWEjcw8YrHm-ztsbMOe2CYULg4/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXhOek01IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--57a6ec2652d16adb12481403a0f3aaea5146ab550d912b95abe5c4d48c5db380/14bbe8168917/t-vidy_mali-futur-live-claudia-ndebele-5.jpg"
   },
   {
     "date": "2027-02-27",

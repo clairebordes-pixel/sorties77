@@ -540,36 +540,6 @@
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Gospel.png"
   },
   {
-    "date": "2026-12-19",
-    "time": "",
-    "title": "Lutherie niv. 2",
-    "type": "concert",
-    "venue": "Les Cuizines",
-    "city": "Chelles",
-    "source_url": "https://www.lescuizines.fr/events/stage-lutherie-niveau-2/",
-    "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/07/finalllllllllll-250x250.jpg"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-10/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "15h00",
-    "title": "Lorange De Noel",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/lorange-de-noel-4/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/DP_LE28099Orange_de_NoC3ABl5B755D_1.jpg"
-  },
-  {
     "date": "2026-12-20",
     "time": "15h00",
     "title": "Choubidouwa",
@@ -578,16 +548,6 @@
     "city": "Serris",
     "source_url": "https://billetterie.seetickets.fr/choubidouwa-ferme-des-communes-serris-20-decembre-2026-css5-velvilledeserris-pg101-ri11786967.html",
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/8/1/csm_Affiche_choubi_neutre_3c8d09865a.jpg"
-  },
-  {
-    "date": "2026-12-20",
-    "time": "10h30",
-    "title": "Mouchette Sauve Noel",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/mouchette-sauve-noel-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/06/mouchette.jpeg"
   },
   {
     "date": "2026-12-20",
@@ -818,6 +778,16 @@
     "city": "Chelles",
     "source_url": "https://www.lescuizines.fr/events/yael-naim/",
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/06/yael-naim-c-dr-scaled-2048x2048-1-250x250.jpg"
+  },
+  {
+    "date": "2027-01-15",
+    "time": "21h00",
+    "title": "194469",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/194469/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/12/Affiche-bordelles.png"
   },
   {
     "date": "2027-01-16",

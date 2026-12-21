@@ -100,6 +100,16 @@
     "image_url": ""
   },
   {
+    "date": "2026-10-03",
+    "time": "20h00",
+    "title": "PAR LA BILLETTERIE EN LIGNE Achetez vos billets sur Weezevent en quelques clics",
+    "type": "spectacle",
+    "venue": "Pôle culturel Michel-Legrand",
+    "city": "Noisiel",
+    "source_url": "https://my.weezevent.com/el-spectacolo ",
+    "image_url": ""
+  },
+  {
     "date": "2026-10-04",
     "time": "15h00",
     "title": "Mulan",
@@ -548,26 +558,6 @@
     "city": "Serris",
     "source_url": "https://billetterie.seetickets.fr/choubidouwa-ferme-des-communes-serris-20-decembre-2026-css5-velvilledeserris-pg101-ri11786967.html",
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/8/1/csm_Affiche_choubi_neutre_3c8d09865a.jpg"
-  },
-  {
-    "date": "2026-12-20",
-    "time": "17h00",
-    "title": "Ldanse Show De Fetes",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/ldanse-show-de-fetes/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/IMG_9486.jpeg"
-  },
-  {
-    "date": "2026-12-21",
-    "time": "10h30",
-    "title": "Mouchette Sauve Noel",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/mouchette-sauve-noel/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/06/mouchette.jpeg"
   },
   {
     "date": "2026-12-21",

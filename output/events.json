@@ -511,16 +511,6 @@
   },
   {
     "date": "2026-12-16",
-    "time": "",
-    "title": "Spectacle – Le Trésor des Jouets",
-    "type": "spectacle",
-    "venue": "Centre Culturel",
-    "city": "Saint-Thibault-des-Vignes",
-    "source_url": "https://www.saintthibaultdesvignes.fr/spectacles/spectacle-le-tresor-des-jouets/",
-    "image_url": "https://www.saintthibaultdesvignes.fr/wp-content/uploads/2026/07/261216-NoelEnfants-spectacle26-27-Affiche-scaled-470x705.png"
-  },
-  {
-    "date": "2026-12-16",
     "time": "20h30",
     "title": "Salomé Gasselin – Le Cairn Consort (LBS)",
     "type": "concert",
@@ -550,23 +540,13 @@
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/8/1/csm_Affiche_choubi_neutre_3c8d09865a.jpg"
   },
   {
-    "date": "2026-12-22",
-    "time": "14h30",
-    "title": "Mere Noel Et Le Grand Cerf",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/mere-noel-et-le-grand-cerf-2/",
-    "image_url": ""
-  },
-  {
     "date": "2026-12-23",
-    "time": "10h30",
+    "time": "14h30",
     "title": "Le Pere Noel Est Enrhume",
     "type": "spectacle",
     "venue": "We Welcome",
     "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/le-pere-noel-est-enrhume-13/",
+    "source_url": "https://we-welcome.fr/reservation/le-pere-noel-est-enrhume-14/",
     "image_url": "https://we-welcome.fr/wp-content/uploads/2025/06/Copie-de-AFFICHES-3-1.png"
   },
   {

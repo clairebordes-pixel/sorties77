@@ -100,16 +100,6 @@
     "image_url": ""
   },
   {
-    "date": "2026-10-03",
-    "time": "20h00",
-    "title": "PAR LA BILLETTERIE EN LIGNE Achetez vos billets sur Weezevent en quelques clics",
-    "type": "spectacle",
-    "venue": "Pôle culturel Michel-Legrand",
-    "city": "Noisiel",
-    "source_url": "https://my.weezevent.com/el-spectacolo ",
-    "image_url": ""
-  },
-  {
     "date": "2026-10-04",
     "time": "15h00",
     "title": "Mulan",
@@ -551,13 +541,23 @@
   },
   {
     "date": "2026-12-29",
-    "time": "10h30",
+    "time": "14h30",
     "title": "La Nouvelle Chanson Du Pere Noel",
     "type": "spectacle",
     "venue": "We Welcome",
     "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/la-nouvelle-chanson-du-pere-noel/",
+    "source_url": "https://we-welcome.fr/reservation/la-nouvelle-chanson-du-pere-noel-2/",
     "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/AFFICHE-LA-NOUVELLE-CHANSON-DU-PERE-NOEL.jpg"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/1d2c67ef-c766-435d-9107-8dfe0d0c2f23/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/9aeade7beada35c83d3b344fbafe43b0/gettyimages-903445498-1798536444-resize.jpg"
   },
   {
     "date": "2027-01-07",
@@ -568,6 +568,36 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=766",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/766.gif"
+  },
+  {
+    "date": "2027-01-07",
+    "time": "14h30",
+    "title": "Atelier patchwork",
+    "type": "atelier",
+    "venue": "Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/26274d14-a8cb-423d-b0df-40e04758e6c1/atelier-patchwork",
+    "image_url": "https://collegien.fr/s/agenda/c922de9e01cba8a4684f6c3471130e4c/gettyimages-682329536-1798470024-resize.jpg"
+  },
+  {
+    "date": "2027-01-09",
+    "time": "14h00",
+    "title": "Atelier répare-tout",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/b3f7dfdd-cdfe-4433-ba16-b065814c9025/atelier-repare-tout",
+    "image_url": "https://collegien.fr/s/agenda/9f8684e630c4c30cad7b1f0935cd62ab/atelier-repare-tout-1798468981-resize.jpg"
+  },
+  {
+    "date": "2027-01-09",
+    "time": "10h00",
+    "title": "Atelier potager de la Fabrique",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/a1a47284-18b7-45b1-afca-00128cbe418f/atelier-potager-de-la-fabrique",
+    "image_url": "https://collegien.fr/s/agenda/38ed162a0dbef7b3fe0f628aa08b90e7/atelier-potager-1798534718-resize.jpg"
   },
   {
     "date": "2027-01-09",
@@ -638,6 +668,26 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://we-welcome.fr/reservation/droles-de-cubes-2/",
     "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/Drole_de_cubes-1.jpeg"
+  },
+  {
+    "date": "2027-01-11",
+    "time": "16h00",
+    "title": "Les cafés blabla",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/b97fb1cd-b1c6-4417-9eda-1cc680dd2362/les-cafes-blabla",
+    "image_url": "https://collegien.fr/s/agenda/e8258e5140317ff36c7f8225a3bf9590/gettyimages-2244547870-1798539588-resize.jpg"
+  },
+  {
+    "date": "2027-01-13",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/7a659301-e4e6-4d24-8971-8e7536512473/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/fdbd31f2027f20378b1a80125fc862db/gettyimages-903445498-1798536522-resize.jpg"
   },
   {
     "date": "2027-01-13",
@@ -810,6 +860,26 @@
     "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/popcircus-scaled.jpg"
   },
   {
+    "date": "2027-01-18",
+    "time": "16h00",
+    "title": "Les cafés blabla",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/b0176668-2f8a-4a07-a729-9ee40187f425/les-cafes-blabla",
+    "image_url": "https://collegien.fr/s/agenda/45c166d697d65080d54501403b433256/gettyimages-2244547870-1798539638-resize.jpg"
+  },
+  {
+    "date": "2027-01-20",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/d797d33f-6991-47b3-8165-0cb698eba316/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/b22b257ad0519d4500539da3c8bcf4dd/gettyimages-903445498-1798536584-resize.jpg"
+  },
+  {
     "date": "2027-01-20",
     "time": "10h00",
     "title": "Cine Junior",
@@ -848,6 +918,16 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=767",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/767.gif"
+  },
+  {
+    "date": "2027-01-21",
+    "time": "14h30",
+    "title": "Atelier patchwork",
+    "type": "atelier",
+    "venue": "Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/7e66c05e-b10c-49ee-b5e0-eec8ea664d11/atelier-patchwork",
+    "image_url": "https://collegien.fr/s/agenda/54fda78aa8a09b4d77b5aaec57b75028/gettyimages-682329536-1798470112-resize.jpg"
   },
   {
     "date": "2027-01-22",
@@ -921,6 +1001,16 @@
   },
   {
     "date": "2027-01-23",
+    "time": "9h30",
+    "title": "Permanence de dépistage visuel",
+    "type": "atelier",
+    "venue": "Accueil de la Fabrique citoyenne",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/3a6e0e04-7196-499e-8ab4-2e356e65b022/permanence-de-depistage-visuel",
+    "image_url": "https://collegien.fr/s/agenda/73e5080f0f3804cb9cf470a8ce895dac/gettyimages-1131853206-1798538788-resize.jpg"
+  },
+  {
+    "date": "2027-01-23",
     "time": "15h00",
     "title": "Écoute immersive de disque - THE DARK SIDE OF THE MOON DE PINK FLOYD",
     "type": "concert",
@@ -958,6 +1048,36 @@
     "city": "Chelles",
     "source_url": "https://www.lescuizines.fr/events/mothers-cake-chest/",
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/10/SITE-2-250x250.jpg"
+  },
+  {
+    "date": "2027-01-23",
+    "time": "10h00",
+    "title": "Café couture : création de doudous",
+    "type": "atelier",
+    "venue": "Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/f060359f-6503-4f3d-ba38-c45e4c3412cf/cafe-couture-creation-de-doudous",
+    "image_url": "https://collegien.fr/s/agenda/747d3443e319a22747fbb873e8b2f9f2/gettyimages-977590556-1798533513-resize.jpg"
+  },
+  {
+    "date": "2027-01-25",
+    "time": "16h00",
+    "title": "Les cafés blabla",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/e92326f1-c8f2-4d70-87b8-edf79e9309f7/les-cafes-blabla",
+    "image_url": "https://collegien.fr/s/agenda/ce47be4abd80ac324c645fd57a27fc73/gettyimages-2244547870-1798539690-resize.jpg"
+  },
+  {
+    "date": "2027-01-27",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/85a2c37a-a42b-466c-b580-180392b2c16a/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/2227d753dc18505031869d44673728e2/gettyimages-903445498-1798536683-resize.jpg"
   },
   {
     "date": "2027-01-27",
@@ -1102,6 +1222,16 @@
   {
     "date": "2027-01-30",
     "time": "10h00",
+    "title": "Atelier d'initiation à l'aquarelle",
+    "type": "atelier",
+    "venue": "Les ateliers de la Fabrique",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/c0ab4972-b204-411a-8610-c6d4943f7e35/atelier-dinitiation-a-laquarelle",
+    "image_url": "https://collegien.fr/s/agenda/1160453108d3e537255e9f7b931f4e90/atelier-aquarelle-1798534309-resize.jpg"
+  },
+  {
+    "date": "2027-01-30",
+    "time": "10h00",
     "title": "Eveil Musical De 0 A 36 Mois",
     "type": "spectacle",
     "venue": "We Welcome",
@@ -1118,6 +1248,26 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-12/",
     "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
+    "date": "2027-02-01",
+    "time": "16h00",
+    "title": "Les cafés blabla",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/024d026d-2b6a-45c7-b1b8-dbb3a9885dc8/les-cafes-blabla",
+    "image_url": "https://collegien.fr/s/agenda/59dfa2df42d9e3d41f5b02bfc32229dd/gettyimages-2244547870-1798539741-resize.jpg"
+  },
+  {
+    "date": "2027-02-03",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/1746e0c7-0340-46f3-9a10-88239845c240/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/2b45e8d6abf59038a975faeeb6dc0782/gettyimages-903445498-1798536744-resize.jpg"
   },
   {
     "date": "2027-02-03",
@@ -1138,6 +1288,16 @@
     "city": "Bailly-Romainvilliers",
     "source_url": "https://www.vostickets.net/billet?id=LA_FERME_CORSANGE",
     "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/32815/images/20260608162840143.webp"
+  },
+  {
+    "date": "2027-02-03",
+    "time": "17h00",
+    "title": "Café couture : création de sacs pour les repas séniors",
+    "type": "atelier",
+    "venue": "Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/ea479a5a-eab3-44b9-94d3-63d09cd98e87/cafe-couture-creation-de-sacs-pour-les-repas-seniors",
+    "image_url": "https://collegien.fr/s/agenda/92a08bf918f44ccd961477be30023da1/gettyimages-1320811701-1798533665-resize.jpg"
   },
   {
     "date": "2027-02-04",
@@ -1161,6 +1321,16 @@
   },
   {
     "date": "2027-02-04",
+    "time": "14h30",
+    "title": "Atelier patchwork",
+    "type": "atelier",
+    "venue": "Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/851f68ba-f607-4bda-9836-6aa4e3c95107/atelier-patchwork",
+    "image_url": "https://collegien.fr/s/agenda/fb2606a5068901da92473666256e6e5b/gettyimages-682329536-1798470348-resize.jpg"
+  },
+  {
+    "date": "2027-02-04",
     "time": "20h30",
     "title": "Clairières dans le ciel – duo Nuvoletta (LBS)",
     "type": "concert",
@@ -1168,6 +1338,16 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=770",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/770.gif"
+  },
+  {
+    "date": "2027-02-04",
+    "time": "21h00",
+    "title": "Mourad Le Coach",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/mourad-le-coach/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Capture-decran-2026-10-23-a-10.14.52.png"
   },
   {
     "date": "2027-02-05",
@@ -1211,6 +1391,26 @@
   },
   {
     "date": "2027-02-06",
+    "time": "14h00",
+    "title": "Atelier répare-tout",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/0b2f8a79-ff96-4220-be93-06024e914140/atelier-repare-tout",
+    "image_url": "https://collegien.fr/s/agenda/ca1d3153a1cf0ed998d4879fbb50d9ab/atelier-repare-tout-1798469597-resize.jpg"
+  },
+  {
+    "date": "2027-02-06",
+    "time": "10h00",
+    "title": "Atelier potager de la Fabrique",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/273c00b0-e9bb-4362-b192-50583541ed19/atelier-potager-de-la-fabrique",
+    "image_url": "https://collegien.fr/s/agenda/d87c68a56bc8eb803b44f25abb627786/atelier-potager-1798534774-resize.jpg"
+  },
+  {
+    "date": "2027-02-06",
     "time": "17h00",
     "title": "Dans Les Bacs - Avec Pony Pony Run Run",
     "type": "concert",
@@ -1250,6 +1450,16 @@
     "image_url": "https://we-welcome.fr/wp-content/uploads/2025/09/Capture-decran-2024-04-18-a-20.10.59-min.jpeg"
   },
   {
+    "date": "2027-02-08",
+    "time": "16h00",
+    "title": "Les cafés blabla",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/83a4c6c2-2b42-4486-b5bd-94d2adb0f089/les-cafes-blabla",
+    "image_url": "https://collegien.fr/s/agenda/d3630410c51e60941a9001a46871070e/gettyimages-2244547870-1798539797-resize.jpg"
+  },
+  {
     "date": "2027-02-09",
     "time": "21h00",
     "title": "Djal Nouveau Spectacle En Rodage",
@@ -1258,6 +1468,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://we-welcome.fr/reservation/djal-nouveau-spectacle-en-rodage/",
     "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/40x60_DJAL_RODAGE_WEB1.jpg"
+  },
+  {
+    "date": "2027-02-10",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/a78957a0-5bf0-40c5-9d20-2a6d2e650982/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/55d99a37b2e1badba7c8df4ccd506a88/gettyimages-903445498-1798536804-resize.jpg"
   },
   {
     "date": "2027-02-10",
@@ -1301,6 +1521,16 @@
   },
   {
     "date": "2027-02-15",
+    "time": "16h00",
+    "title": "Les cafés blabla",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/4a1dfaf6-d407-4469-8614-6669b0c96af6/les-cafes-blabla",
+    "image_url": "https://collegien.fr/s/agenda/ba95d78a7c942571185308775a97a3a0/gettyimages-2244547870-1798540202-resize.jpg"
+  },
+  {
+    "date": "2027-02-15",
     "time": "",
     "title": "Chantier de jardinage RU/ENG  — Février 2027",
     "type": "atelier",
@@ -1308,6 +1538,16 @@
     "city": "Crécy-la-Chapelle",
     "source_url": "https://www.billetweb.fr/shop.php?event=gardening-feb2027&multi=33459&color=e3bd00&from_multi=1",
     "image_url": "https://www.billetweb.fr/files/event/150/1489840.jpg"
+  },
+  {
+    "date": "2027-02-17",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/386de477-12e1-48f2-9785-f32c0c8b5328/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/99ef04eb612baf0e86671a5109e22154/gettyimages-903445498-1798536874-resize.jpg"
   },
   {
     "date": "2027-02-18",
@@ -1381,13 +1621,13 @@
   },
   {
     "date": "2027-02-24",
-    "time": "20h30",
-    "title": "May B",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/may-b",
-    "image_url": "https://medias.artishoc.coop/fdb/haF_nmeRx3QcukKqm0jWRjV3xMoHouxUVFkMOhy9bYY/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXhOek0zIiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--468d97109872e08d215da74d40da983a9b7a9461d5499dda028b4cd512964c1b/68db1ff87dfa/mayb3_hervederoo-2-copie.jpg"
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/376f729e-b45d-4140-8f69-afd1ac593275/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/9808ae38758804501ca3fc0697050e03/gettyimages-903445498-1798536953-resize.jpg"
   },
   {
     "date": "2027-02-24",
@@ -1471,26 +1711,6 @@
   },
   {
     "date": "2027-02-27",
-    "time": "18h00",
-    "title": "LUX ou la petite fille qui avait peur du blanc",
-    "type": "spectacle",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/lux-petite-fille-peur-du-blanc",
-    "image_url": "https://medias.artishoc.coop/fdb/vfw-Zc3aDmM1SBMn3sQZ3qzk-yVETf8Y-rUgnRJwd7M/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ERTNPRGt4IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--1d3daf8bd7ac1b318e516c935bf393dc46b8dc6583721fa587171d617c567613/433897c7c70c/ilaria-triolo-lux-grotte1.jpg"
-  },
-  {
-    "date": "2027-02-27",
-    "time": "18h45",
-    "title": "Mali Futur Live",
-    "type": "concert",
-    "venue": "Ferme du Buisson",
-    "city": "Noisiel",
-    "source_url": "https://www.lafermedubuisson.com/fr/mali-futur-live",
-    "image_url": "https://medias.artishoc.coop/fdb/fKy8eHyKaUhIx3lisXWEjcw8YrHm-ztsbMOe2CYULg4/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5ESXhOek01IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--57a6ec2652d16adb12481403a0f3aaea5146ab550d912b95abe5c4d48c5db380/14bbe8168917/t-vidy_mali-futur-live-claudia-ndebele-5.jpg"
-  },
-  {
-    "date": "2027-02-27",
     "time": "20h00",
     "title": "METEOR-HITS - Karaoké",
     "type": "concert",
@@ -1542,6 +1762,16 @@
   {
     "date": "2027-02-27",
     "time": "10h00",
+    "title": "Atelier création de bougie parfumée",
+    "type": "atelier",
+    "venue": "Les ateliers de la Fabrique",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/807e1988-52b1-4c97-a059-f9ddc24a4a88/atelier-creation-de-bougie-parfumee",
+    "image_url": "https://collegien.fr/s/agenda/5d4ae76f053f8f2516ad12961ef7fe97/gettyimages-2250109294-1798534518-resize.jpg"
+  },
+  {
+    "date": "2027-02-27",
+    "time": "10h00",
     "title": "Eveil Musical De 0 A 36 Mois",
     "type": "spectacle",
     "venue": "We Welcome",
@@ -1570,6 +1800,16 @@
     "image_url": "images/lagnySurMarne_charlesVanel/deux-rien.png"
   },
   {
+    "date": "2027-03-03",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/4a457cc2-ebe1-4510-81c3-917a579342d1/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/29539ed932d32f1c56324cded92c07c2/gettyimages-903445498-1798537015-resize.jpg"
+  },
+  {
     "date": "2027-03-04",
     "time": "19h30",
     "title": "Soirée stand-up (au bar)",
@@ -1578,6 +1818,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/generic/standup-bar.png"
+  },
+  {
+    "date": "2027-03-04",
+    "time": "18h30",
+    "title": "Atelier : comprendre sa facture énergétique",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/43a631f6-da41-4010-aac7-1bfe5b497556/atelier-comprendre-sa-facture-energetique",
+    "image_url": "https://collegien.fr/s/agenda/98c39996bf1543e974747a2549b3107c/gettyimages-2267173514-1798535158-resize.jpg"
   },
   {
     "date": "2027-03-04",
@@ -1591,6 +1841,16 @@
   },
   {
     "date": "2027-03-04",
+    "time": "14h30",
+    "title": "Atelier patchwork",
+    "type": "atelier",
+    "venue": "Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/091bc512-3f18-44da-915f-6528ff22c7cb/atelier-patchwork",
+    "image_url": "https://collegien.fr/s/agenda/7221e5c8ec6b08ef6d3f9ff3ce6eb1d1/gettyimages-682329536-1798470413-resize.jpg"
+  },
+  {
+    "date": "2027-03-04",
     "time": "20h30",
     "title": "Le Barbier de Séville ou la précaution inutile",
     "type": "spectacle",
@@ -1598,6 +1858,16 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=772",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/772.gif"
+  },
+  {
+    "date": "2027-03-04",
+    "time": "21h00",
+    "title": "Ayrton Gomes Dans Ptit Con",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/ayrton-gomes-dans-ptit-con/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/11/be5b7eda-ab75-4535-be54-f5774051641a.webp"
   },
   {
     "date": "2027-03-05",
@@ -1638,6 +1908,66 @@
     "city": "Chelles",
     "source_url": "https://www.lescuizines.fr/events/elephanz/",
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/06/250929-Elephanz-935-c-Guillaume-Blot-BD-250x250.jpg"
+  },
+  {
+    "date": "2027-03-05",
+    "time": "19h00",
+    "title": "Soirée filles",
+    "type": "spectacle",
+    "venue": "Maison communale Lucien Zmuda",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/2d519916-4fbf-4e79-8674-420cd1b89e9a/soiree-filles",
+    "image_url": "https://collegien.fr/s/agenda/019f8b946a256d9357eadc5ace2c8678/gettyimages-2172739316-1798468459-resize.jpg"
+  },
+  {
+    "date": "2027-03-05",
+    "time": "21h00",
+    "title": "Lhomme Parfait Nexiste Pas",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/lhomme-parfait-nexiste-pas-2/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/06/hommeparfait.jpg"
+  },
+  {
+    "date": "2027-03-06",
+    "time": "9h30",
+    "title": "Permanence de dépistage visuel",
+    "type": "atelier",
+    "venue": "Accueil de la Fabrique citoyenne",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/225c50df-4dd9-4b59-a208-a566bebd8bda/permanence-de-depistage-visuel",
+    "image_url": "https://collegien.fr/s/agenda/976abf49974d4686f87192efa0513ae0/gettyimages-1131853206-1798538869-resize.jpg"
+  },
+  {
+    "date": "2027-03-06",
+    "time": "15h00",
+    "title": "Atelier couture : création de serviettes hygiéniques lavables",
+    "type": "spectacle",
+    "venue": "Espace Part’âge – Résidence Intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/985206b8-1ab9-4332-80d3-f9102df3d4f2/atelier-couture-creation-de-serviettes-hygieniques-lavables",
+    "image_url": "https://collegien.fr/s/agenda/f42c7f9c8aeab0fc412031e192e2119d/gettyimages-1409323416-1798467178-resize.jpg"
+  },
+  {
+    "date": "2027-03-06",
+    "time": "14h00",
+    "title": "Atelier répare-tout",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/e6aa505d-8b78-4360-aede-c0eddbdd63e0/atelier-repare-tout",
+    "image_url": "https://collegien.fr/s/agenda/dff8e9c2ac33381546d96deea9922999/atelier-repare-tout-1798469766-resize.jpg"
+  },
+  {
+    "date": "2027-03-06",
+    "time": "10h00",
+    "title": "Atelier potager de la Fabrique",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/078929b4-fd80-40cd-b03a-f585066dfd11/atelier-potager-de-la-fabrique",
+    "image_url": "https://collegien.fr/s/agenda/32b3ee0272954b956a7d1f86f76afa21/atelier-potager-1798534859-resize.jpg"
   },
   {
     "date": "2027-03-06",
@@ -1690,6 +2020,26 @@
     "image_url": ""
   },
   {
+    "date": "2027-03-09",
+    "time": "18h00",
+    "title": "Atelier DIY* création de cosmétiques",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/ff742bb0-8a81-45ab-a661-6c2c499092d0/atelier-diy-creation-de-cosmetiques",
+    "image_url": "https://collegien.fr/s/agenda/32cbf687880eb1674a07bf717761dd3a/gettyimages-1401301021-1798535325-resize.jpg"
+  },
+  {
+    "date": "2027-03-10",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/bbb5d742-2e2b-4bc2-9081-ac9135559166/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/6a4d5952d4c018a1c1af9fa590a10dda/gettyimages-903445498-1798537124-resize.jpg"
+  },
+  {
     "date": "2027-03-11",
     "time": "20h30",
     "title": "Je suis",
@@ -1698,6 +2048,16 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=774",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/774.gif"
+  },
+  {
+    "date": "2027-03-11",
+    "time": "21h00",
+    "title": "Leandre Dans Privilegie",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/leandre-dans-privilegie/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/03/LEANDRE-40x60-WEB-scaled.jpg"
   },
   {
     "date": "2027-03-12",
@@ -1740,6 +2100,26 @@
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Lart-du-couple.png"
   },
   {
+    "date": "2027-03-12",
+    "time": "21h00",
+    "title": "Les Faux Airs",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/les-faux-airs-2/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/06/AFFICHE_20250211_VDEF-scaled.jpg"
+  },
+  {
+    "date": "2027-03-13",
+    "time": "10h00",
+    "title": "Atelier d'initiation au self-défense",
+    "type": "spectacle",
+    "venue": "Espace Part’âge – Résidence Intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/77361d9d-2cc5-4125-bd69-35f046064e20/atelier-dinitiation-au-self-defense",
+    "image_url": "https://collegien.fr/s/agenda/097e26b2ffb0339458b55da17425a71f/gettyimages-14882575542-1798467748-resize.jpg"
+  },
+  {
     "date": "2027-03-13",
     "time": "16h00",
     "title": "Goûter-concert : McAnuff Family & The Ligerians",
@@ -1780,6 +2160,36 @@
     "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/32819/images/20260608162652107.webp"
   },
   {
+    "date": "2027-03-13",
+    "time": "10h00",
+    "title": "Atelier création de masques de carnaval",
+    "type": "atelier",
+    "venue": "Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/3dd9ab46-23f0-4742-bda0-47de490eb6a3/cafe-couture-atelier-creation-de-masques-de-carnaval",
+    "image_url": "https://collegien.fr/s/agenda/a41b3bb3e6b050b6c9067c67f663b915/gettyimages-1426654597-1798534186-resize.jpg"
+  },
+  {
+    "date": "2027-03-13",
+    "time": "10h00",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-14/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2027-03-13",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-15/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
     "date": "2027-03-14",
     "time": "11h00",
     "title": "Rémi - ma guitare à tiroirs",
@@ -1790,6 +2200,36 @@
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Remi-Comptines.png"
   },
   {
+    "date": "2027-03-15",
+    "time": "",
+    "title": "Initiation au Tarot",
+    "type": "atelier",
+    "venue": "Espace Part'âge - Résidence Intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/eef1ecde-cab9-4bcd-8403-6f3205c55e7e/initiation-au-tarot",
+    "image_url": "https://collegien.fr/s/agenda/3f4366aeb9c157cf9a30c90693eafc55/gettyimages-2212892767-1798549947-resize.jpg"
+  },
+  {
+    "date": "2027-03-15",
+    "time": "16h00",
+    "title": "Les cafés blabla",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/77913fde-bfd4-4d99-a1fe-a1950fa6bf63/les-cafes-blabla",
+    "image_url": "https://collegien.fr/s/agenda/c20a7ce2a627ba838cfbff082db35197/gettyimages-2244547870-1798549220-resize.jpg"
+  },
+  {
+    "date": "2027-03-17",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/06b83a8a-16f4-4032-8305-a9eca83089f1/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/d60678e8f2ba9c540798ebbde31177e8/gettyimages-903445498-1798537073-resize.jpg"
+  },
+  {
     "date": "2027-03-18",
     "time": "19h30",
     "title": "Soirée concert (au bar)",
@@ -1798,6 +2238,26 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/generic/concert-bar.png"
+  },
+  {
+    "date": "2027-03-18",
+    "time": "14h30",
+    "title": "Atelier patchwork",
+    "type": "atelier",
+    "venue": "Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/1221eea9-dc7e-46d8-b84f-827702d309ed/atelier-patchwork",
+    "image_url": "https://collegien.fr/s/agenda/35937e34256cf4e5b2f7da08871d2a0b/gettyimages-682329536-1798470479-resize.jpg"
+  },
+  {
+    "date": "2027-03-18",
+    "time": "21h00",
+    "title": "Big S",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/big-s/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/Affiche-neutre-BIG-S_story-insta-1.jpg"
   },
   {
     "date": "2027-03-19",
@@ -1850,6 +2310,26 @@
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/12/VOWSKI-©-ZOE-CASAS-bd-250x250.jpg"
   },
   {
+    "date": "2027-03-19",
+    "time": "21h00",
+    "title": "Merci Au Suivant",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/merci-au-suivant/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/mas-2-scaled.jpg"
+  },
+  {
+    "date": "2027-03-20",
+    "time": "9h30",
+    "title": "Atelier oser sa voix : oser être soi, oser prendre sa place !",
+    "type": "spectacle",
+    "venue": "1er étage de la Fabrique citoyenne",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/4dcb057e-9128-4d91-b552-021466834892/atelier-oser-sa-voix-oser-etre-soi-oser-prendre-sa-place",
+    "image_url": "https://collegien.fr/s/agenda/2e0aca891f2a8aedf265edf533a6d9a8/gettyimages-22746306532-1798468218-resize.jpg"
+  },
+  {
     "date": "2027-03-20",
     "time": "",
     "title": "Concert – Kitty Rock Show",
@@ -1890,6 +2370,16 @@
     "image_url": ""
   },
   {
+    "date": "2027-03-22",
+    "time": "16h00",
+    "title": "Les cafés blabla",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/95f714c5-4598-455c-a619-3c462b295bd8/les-cafes-blabla",
+    "image_url": "https://collegien.fr/s/agenda/f4aa0dd960521e045ae2f20621fb4ee9/gettyimages-2244547870-1798549277-resize.jpg"
+  },
+  {
     "date": "2027-03-24",
     "time": "11h00",
     "title": "Comptines (1-3 ans)",
@@ -1902,12 +2392,42 @@
   {
     "date": "2027-03-24",
     "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/66f99f4f-31bc-4a7d-9309-af5edf9c2e7c/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/98b17f068d5d9b7668e19fb8ae470841/gettyimages-903445498-1798537201-resize.jpg"
+  },
+  {
+    "date": "2027-03-24",
+    "time": "18h30",
     "title": "Atelier Heppines Is Cheap",
     "type": "atelier",
     "venue": "La Ferme Corsange",
     "city": "Bailly-Romainvilliers",
     "source_url": "https://www.vostickets.net/billet?id=LA_FERME_CORSANGE",
     "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/32822/images/20260610171926961.webp"
+  },
+  {
+    "date": "2027-03-24",
+    "time": "09h30",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-24/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2027-03-24",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-26/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
   },
   {
     "date": "2027-03-25",
@@ -1950,6 +2470,16 @@
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/09/2022_07_compresse-vieux-farka-tour-mona-sessions-at-mona-mona-foma-2023_52713224877_o-min-1-scaled-e1791469411787-250x250.jpg"
   },
   {
+    "date": "2027-03-26",
+    "time": "21h00",
+    "title": "Panik Sur La Hotline",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/panik-sur-la-hotline/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Capture-decran-2026-02-25-a-13.27.54-1.png"
+  },
+  {
     "date": "2027-03-27",
     "time": "16h00",
     "title": "Contes en musique (4-6 ans)",
@@ -1980,6 +2510,36 @@
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Zelie-la-Pirate.png"
   },
   {
+    "date": "2027-03-27",
+    "time": "14h00",
+    "title": "Atelier de reliure",
+    "type": "atelier",
+    "venue": "Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/ded7ae49-d848-464f-a151-e626e942368f/cafe-couture-atelier-reliure",
+    "image_url": "https://collegien.fr/s/agenda/0afa92fc0f8a9cf051bf2961b06ac56b/gettyimages-1021156028-1798534034-resize.jpg"
+  },
+  {
+    "date": "2027-03-27",
+    "time": "10h00",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-15/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2027-03-27",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-16/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
     "date": "2027-03-28",
     "time": "17h00",
     "title": "Ciné-concert (Charlie Chaplin)",
@@ -1988,6 +2548,36 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/lagnySurMarne_charlesVanel/cine-concert.png"
+  },
+  {
+    "date": "2027-03-29",
+    "time": "16h00",
+    "title": "Les cafés blabla",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/862a8508-fe2d-4d39-84c3-8413848dede8/les-cafes-blabla",
+    "image_url": "https://collegien.fr/s/agenda/8051a3c40561002834e59d566b7430cf/gettyimages-2244547870-1798549335-resize.jpg"
+  },
+  {
+    "date": "2027-03-31",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/a7a395f1-0887-41cf-9e94-ea08d63f5f0c/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/b299ad862b6f12cb57679f0538eca514/gettyimages-903445498-1798537251-resize.jpg"
+  },
+  {
+    "date": "2027-03-31",
+    "time": "17h00",
+    "title": "Café couture : création de sacs pour les repas séniors",
+    "type": "atelier",
+    "venue": "Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/675b17e0-a3f7-45dd-be2e-5ec4934dea84/cafe-couture-creation-de-sacs-pour-les-repas-seniors",
+    "image_url": "https://collegien.fr/s/agenda/bd85282513da4089c441926e1975898c/gettyimages-1320811701-1798533764-resize.jpg"
   },
   {
     "date": "2027-04-01",
@@ -2008,6 +2598,16 @@
     "city": "Magny-le-Hongre",
     "source_url": "https://www.file7.com/fr/programme/programme/01-04-2027-10h15-super-week-end-kidz-peace-lobe-seance-scolaire.html",
     "image_url": "https://www.file7.com/wmedias/original/PEACE_AND_LOBE-440x340.jpg"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "14h30",
+    "title": "Atelier patchwork",
+    "type": "atelier",
+    "venue": "Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/eeff919e-4a24-4679-a682-6a7dfc9834ef/atelier-patchwork",
+    "image_url": "https://collegien.fr/s/agenda/8b8388180314a337c9aa3c5aa8e2f37a/gettyimages-682329536-1798470544-resize.jpg"
   },
   {
     "date": "2027-04-02",
@@ -2072,6 +2672,26 @@
   {
     "date": "2027-04-03",
     "time": "14h00",
+    "title": "Atelier répare-tout",
+    "type": "atelier",
+    "venue": "Fabrique Citoyenne",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/3a66fee0-7189-4834-8155-a1782f914a43/atelier-repare-tout",
+    "image_url": "https://collegien.fr/s/agenda/c6a01432c8138d46ba39957a8250e027/atelier-repare-tout-1798469825-resize.jpg"
+  },
+  {
+    "date": "2027-04-03",
+    "time": "10h00",
+    "title": "Atelier potager de la Fabrique",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/8fedf217-3bf2-4107-af30-0d5eaa218b03/atelier-potager-de-la-fabrique",
+    "image_url": "https://collegien.fr/s/agenda/77ee3bc58ce560b86c2b59363281e914/atelier-potager-1798534919-resize.jpg"
+  },
+  {
+    "date": "2027-04-03",
+    "time": "14h00",
     "title": "Atelier parent - enfant : Deviens meneur.se de bal",
     "type": "atelier",
     "venue": "File7",
@@ -2100,6 +2720,26 @@
     "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/32824/images/20260616160001627.webp"
   },
   {
+    "date": "2027-04-05",
+    "time": "16h00",
+    "title": "Les cafés blabla",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/3d3d290e-03d4-4998-bd7c-deb1dad35014/les-cafes-blabla",
+    "image_url": "https://collegien.fr/s/agenda/d9896106ca98d3d05b8cbdf4fd8b13a1/gettyimages-2244547870-1798549416-resize.jpg"
+  },
+  {
+    "date": "2027-04-07",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/f4ebed6b-bd64-43df-993a-a615d87aa61f/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/5e6d27a7a8a8330df4b53240737ccc85/gettyimages-903445498-1798537320-resize.jpg"
+  },
+  {
     "date": "2027-04-09",
     "time": "20h00",
     "title": "Ladaniva",
@@ -2108,6 +2748,26 @@
     "city": "Magny-le-Hongre",
     "source_url": "https://www.file7.com/fr/programme/programme/09-04-2027-20h00-ladaniva.html",
     "image_url": "https://www.file7.com/wmedias/original/Ladaniva_Yasaman_cover_photo_HD_RVB-440x340.jpg"
+  },
+  {
+    "date": "2027-04-12",
+    "time": "16h00",
+    "title": "Les cafés blabla",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/4ea4baf6-3657-452f-bfb9-f6734f921a71/les-cafes-blabla",
+    "image_url": "https://collegien.fr/s/agenda/3eb414bf1c2a66a09c185d60553417b8/gettyimages-2244547870-1798549477-resize.jpg"
+  },
+  {
+    "date": "2027-04-14",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/3667503c-0419-47c8-b258-dbca230e03fc/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/20c86a628232a67e7bd46f76fba7ce12/gettyimages-903445498-1798537380-resize.jpg"
   },
   {
     "date": "2027-04-15",
@@ -2128,6 +2788,16 @@
     "city": "Montévrain",
     "source_url": "https://www.billetweb.fr/millesime-zack-stan",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Zack-et-Stan.png"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/7cdfffc3-c2cd-4b71-a7a2-13edaf380937/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/ce393994e8cf430867408678d1a5a9c8/gettyimages-903445498-1798537508-resize.jpg"
   },
   {
     "date": "2027-04-22",
@@ -2238,6 +2908,16 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/82014beb-41fa-4356-bd59-14f6cbb2a061/starmania",
     "image_url": "https://collegien.fr/s/agenda/2d71b2ae158c7c5912cc0bbde2bb9d95/bandeau-site-starmania-05-1790937711-resize.jpg"
+  },
+  {
+    "date": "2027-04-28",
+    "time": "18h30",
+    "title": "Les paniers de l'AMAP de Rentilly",
+    "type": "atelier",
+    "venue": "Fabrique citoyenne rez-de-chaussée",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/5b5f31ff-e796-4379-9fc1-5811fafca416/les-paniers-de-lamap-de-rentilly",
+    "image_url": "https://collegien.fr/s/agenda/7a98af17e63a0ac09ce2e96d03992fbc/gettyimages-903445498-1798537567-resize.jpg"
   },
   {
     "date": "2027-04-29",

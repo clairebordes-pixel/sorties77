@@ -10,6 +10,426 @@
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/12/6c73ec83f4724eb0a797a88cf9827f99.full_.image_-250x250.jpg"
   },
   {
+    "date": "2026-01-09",
+    "time": "21h00",
+    "title": "Paris Comedy Club",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/paris-comedy-club-13/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/09/Capture-decran-2024-04-18-a-20.10.59-min.jpeg"
+  },
+  {
+    "date": "2026-01-10",
+    "time": "10h30",
+    "title": "Droles De Cubes",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/droles-de-cubes-2/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/Drole_de_cubes-1.jpeg"
+  },
+  {
+    "date": "2026-01-13",
+    "time": "09h30",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-22/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2026-01-13",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-24/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
+    "date": "2026-01-13",
+    "time": "14h30",
+    "title": "Musicals Kids",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/musicals-kids/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Musicals-kids-scaled.png"
+  },
+  {
+    "date": "2026-01-14",
+    "time": "21h00",
+    "title": "Audrey Perrin",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/audrey-perrin/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/12/affiche-datee-spectacles-1-1.png"
+  },
+  {
+    "date": "2026-01-15",
+    "time": "21h00",
+    "title": "194469",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/194469/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/12/Affiche-bordelles.png"
+  },
+  {
+    "date": "2026-01-16",
+    "time": "10h00",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-10/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2026-01-16",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-11/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
+    "date": "2026-01-17",
+    "time": "10h30",
+    "title": "Pop Circus",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/pop-circus/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/popcircus-scaled.jpg"
+  },
+  {
+    "date": "2026-01-20",
+    "time": "20h00",
+    "title": "Soiree Celibataire Speech For Love",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/soiree-celibataire-speech-for-love/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/11/Affiche-Soiree-Speech-for-Love-A3-5.png"
+  },
+  {
+    "date": "2026-01-22",
+    "time": "21h00",
+    "title": "Bebe A Tout Prix",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/bebe-a-tout-prix/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/bb.png"
+  },
+  {
+    "date": "2026-01-27",
+    "time": "21h00",
+    "title": "Daron Noir",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/daron-noir/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/Affiche-neutre_DaronNoir_2026-2.jpg"
+  },
+  {
+    "date": "2026-01-29",
+    "time": "21h00",
+    "title": "Amant Malgre Lui",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/amant-malgre-lui/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/IMG_7398-2.jpg"
+  },
+  {
+    "date": "2026-01-30",
+    "time": "10h00",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-11/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2026-01-30",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-12/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
+    "date": "2026-02-04",
+    "time": "21h00",
+    "title": "Mourad Le Coach",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/mourad-le-coach/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Capture-decran-2026-10-23-a-10.14.52.png"
+  },
+  {
+    "date": "2026-02-05",
+    "time": "21h00",
+    "title": "Baisers Coquillages Et Crustaces",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/baisers-coquillages-et-crustaces/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Baisers-coquillages-et-crustaces.jpg"
+  },
+  {
+    "date": "2026-02-06",
+    "time": "21h00",
+    "title": "Paris Comedy Club",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/paris-comedy-club-14/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/09/Capture-decran-2024-04-18-a-20.10.59-min.jpeg"
+  },
+  {
+    "date": "2026-02-09",
+    "time": "21h00",
+    "title": "Djal Nouveau Spectacle En Rodage",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/djal-nouveau-spectacle-en-rodage/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/40x60_DJAL_RODAGE_WEB1.jpg"
+  },
+  {
+    "date": "2026-02-10",
+    "time": "21h00",
+    "title": "Djal Nouveau Spectacle En Rodage",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/djal-nouveau-spectacle-en-rodage-2/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/40x60_DJAL_RODAGE_WEB1.jpg"
+  },
+  {
+    "date": "2026-02-13",
+    "time": "10h00",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-12/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2026-02-13",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-13/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
+    "date": "2026-02-18",
+    "time": "21h00",
+    "title": "Nina Azoulai",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/nina-azoulai/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/05/nina_azoulai_1726823093-compressed.jpg"
+  },
+  {
+    "date": "2026-02-24",
+    "time": "09h30",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-23/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2026-02-24",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-25/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
+    "date": "2026-02-26",
+    "time": "21h00",
+    "title": "Nuit Divresse",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/nuit-divresse-2/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/vz-5f9b3215-a932-4cc8-9dd4-83b1290dc33a-1.jpeg"
+  },
+  {
+    "date": "2026-02-27",
+    "time": "10h00",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-13/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2026-02-27",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-14/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
+    "date": "2026-03-04",
+    "time": "21h00",
+    "title": "Ayrton Gomes Dans Ptit Con",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/ayrton-gomes-dans-ptit-con/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/11/be5b7eda-ab75-4535-be54-f5774051641a.webp"
+  },
+  {
+    "date": "2026-03-05",
+    "time": "21h00",
+    "title": "Lhomme Parfait Nexiste Pas",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/lhomme-parfait-nexiste-pas-2/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/06/hommeparfait.jpg"
+  },
+  {
+    "date": "2026-03-11",
+    "time": "21h00",
+    "title": "Leandre Dans Privilegie",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/leandre-dans-privilegie/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/03/LEANDRE-40x60-WEB-scaled.jpg"
+  },
+  {
+    "date": "2026-03-12",
+    "time": "21h00",
+    "title": "Les Faux Airs",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/les-faux-airs-2/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/06/AFFICHE_20250211_VDEF-scaled.jpg"
+  },
+  {
+    "date": "2026-03-13",
+    "time": "10h00",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-14/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2026-03-13",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-15/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
+    "date": "2026-03-18",
+    "time": "21h00",
+    "title": "Big S",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/big-s/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/Affiche-neutre-BIG-S_story-insta-1.jpg"
+  },
+  {
+    "date": "2026-03-19",
+    "time": "21h00",
+    "title": "Merci Au Suivant",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/merci-au-suivant/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/mas-2-scaled.jpg"
+  },
+  {
+    "date": "2026-03-24",
+    "time": "09h30",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-24/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2026-03-24",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-26/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
+    "date": "2026-03-26",
+    "time": "21h00",
+    "title": "Panik Sur La Hotline",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/panik-sur-la-hotline/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Capture-decran-2026-02-25-a-13.27.54-1.png"
+  },
+  {
+    "date": "2026-03-27",
+    "time": "10h00",
+    "title": "Eveil Musical De 0 A 36 Mois",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-15/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+  },
+  {
+    "date": "2026-03-27",
+    "time": "11h45",
+    "title": "Eveil Musical 3 5 Ans",
+    "type": "spectacle",
+    "venue": "We Welcome",
+    "city": "Lagny-sur-Marne",
+    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-16/",
+    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+  },
+  {
     "date": "2026-09-18",
     "time": "20h30",
     "title": "Smile",
@@ -97,6 +517,16 @@
     "venue": "La Ferme des Communes",
     "city": "Serris",
     "source_url": "https://billetterie.seetickets.fr/ma-famille-en-or-ferme-des-communes-serris-03-octobre-2026-css5-velvilledeserris-pg101-ri11776181.html",
+    "image_url": ""
+  },
+  {
+    "date": "2026-10-03",
+    "time": "20h00",
+    "title": "PAR LA BILLETTERIE EN LIGNE Achetez vos billets sur Weezevent en quelques clics",
+    "type": "spectacle",
+    "venue": "Pôle culturel Michel-Legrand",
+    "city": "Noisiel",
+    "source_url": "https://my.weezevent.com/el-spectacolo ",
     "image_url": ""
   },
   {
@@ -540,16 +970,6 @@
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/8/1/csm_Affiche_choubi_neutre_3c8d09865a.jpg"
   },
   {
-    "date": "2026-12-29",
-    "time": "14h30",
-    "title": "La Nouvelle Chanson Du Pere Noel",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/la-nouvelle-chanson-du-pere-noel-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/AFFICHE-LA-NOUVELLE-CHANSON-DU-PERE-NOEL.jpg"
-  },
-  {
     "date": "2027-01-06",
     "time": "18h30",
     "title": "Les paniers de l'AMAP de Rentilly",
@@ -650,26 +1070,6 @@
     "image_url": ""
   },
   {
-    "date": "2027-01-09",
-    "time": "21h00",
-    "title": "Paris Comedy Club",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/paris-comedy-club-13/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/09/Capture-decran-2024-04-18-a-20.10.59-min.jpeg"
-  },
-  {
-    "date": "2027-01-10",
-    "time": "10h30",
-    "title": "Droles De Cubes",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/droles-de-cubes-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/Drole_de_cubes-1.jpeg"
-  },
-  {
     "date": "2027-01-11",
     "time": "16h00",
     "title": "Les cafés blabla",
@@ -681,6 +1081,16 @@
   },
   {
     "date": "2027-01-13",
+    "time": "15h00",
+    "title": "Les ateliers familles",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/0581cd31-979e-4437-9eaa-e2c2ac9bcf64/les-ateliers-familles",
+    "image_url": "https://collegien.fr/s/agenda/731ae30af8750c2d28720ea3c1f8c2b1/atelier-familles-1798554946-resize.jpg"
+  },
+  {
+    "date": "2027-01-13",
     "time": "18h30",
     "title": "Les paniers de l'AMAP de Rentilly",
     "type": "atelier",
@@ -688,36 +1098,6 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/7a659301-e4e6-4d24-8971-8e7536512473/les-paniers-de-lamap-de-rentilly",
     "image_url": "https://collegien.fr/s/agenda/fdbd31f2027f20378b1a80125fc862db/gettyimages-903445498-1798536522-resize.jpg"
-  },
-  {
-    "date": "2027-01-13",
-    "time": "09h30",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-22/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-01-13",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-24/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
-  },
-  {
-    "date": "2027-01-13",
-    "time": "14h30",
-    "title": "Musicals Kids",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/musicals-kids/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Musicals-kids-scaled.png"
   },
   {
     "date": "2027-01-14",
@@ -731,13 +1111,13 @@
   },
   {
     "date": "2027-01-14",
-    "time": "21h00",
-    "title": "Audrey Perrin",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/audrey-perrin/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/12/affiche-datee-spectacles-1-1.png"
+    "time": "10h00",
+    "title": "Atelier mémoire",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/80340344-1319-4356-b8ba-e6e141077c0d/atelier-memoire",
+    "image_url": "https://collegien.fr/s/agenda/5812f92450ccaf17275500841c70924a/gettyimages-179054467-1798627039-resize.jpg"
   },
   {
     "date": "2027-01-15",
@@ -768,16 +1148,6 @@
     "city": "Chelles",
     "source_url": "https://www.lescuizines.fr/events/yael-naim/",
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/06/yael-naim-c-dr-scaled-2048x2048-1-250x250.jpg"
-  },
-  {
-    "date": "2027-01-15",
-    "time": "21h00",
-    "title": "194469",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/194469/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/12/Affiche-bordelles.png"
   },
   {
     "date": "2027-01-16",
@@ -821,23 +1191,13 @@
   },
   {
     "date": "2027-01-16",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
+    "time": "14h00",
+    "title": "L'intelligence artificielle au service de nos souvenirs",
     "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-10/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-01-16",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-11/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+    "venue": "Les ateliers de la Fabrique, 1er étage",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/e3958cf8-e8dd-4f88-85d0-d7fcae983ac0/lintelligence-artificielle-au-service-de-nos-souvenirs",
+    "image_url": "https://collegien.fr/s/agenda/6c4bb406b3e7cd5447f7a76fd7008806/gettyimages-475181496-1798553939-resize.jpg"
   },
   {
     "date": "2027-01-17",
@@ -850,16 +1210,6 @@
     "image_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/841/spectacle/32812/images/20260608162515957.webp"
   },
   {
-    "date": "2027-01-17",
-    "time": "10h30",
-    "title": "Pop Circus",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/pop-circus/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/popcircus-scaled.jpg"
-  },
-  {
     "date": "2027-01-18",
     "time": "16h00",
     "title": "Les cafés blabla",
@@ -868,6 +1218,16 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/b0176668-2f8a-4a07-a729-9ee40187f425/les-cafes-blabla",
     "image_url": "https://collegien.fr/s/agenda/45c166d697d65080d54501403b433256/gettyimages-2244547870-1798539638-resize.jpg"
+  },
+  {
+    "date": "2027-01-20",
+    "time": "15h00",
+    "title": "Les ateliers familles",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/39cbc7fa-50f7-4ab5-88b4-f7f438b1bcac/les-ateliers-familles",
+    "image_url": "https://collegien.fr/s/agenda/24ec8468b67314c2013d215b77034476/atelier-familles-1798555239-resize.jpg"
   },
   {
     "date": "2027-01-20",
@@ -891,13 +1251,13 @@
   },
   {
     "date": "2027-01-20",
-    "time": "20h00",
-    "title": "Soiree Celibataire Speech For Love",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/soiree-celibataire-speech-for-love/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/11/Affiche-Soiree-Speech-for-Love-A3-5.png"
+    "time": "10h15",
+    "title": "Café numérique : Smartphone : échange et questions du quotidien",
+    "type": "atelier",
+    "venue": "Les ateliers de la Fabrique, 1er étage",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/0bf15a97-a3d0-447c-afb1-ebac3676cb73/cafe-numerique-smartphone-echange-et-questions-du-quotidien",
+    "image_url": "https://collegien.fr/s/agenda/07c4b1fdd1ef8da2d7e9393071204b71/gettyimages-2239964983-1798551584-resize.jpg"
   },
   {
     "date": "2027-01-21",
@@ -908,6 +1268,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/lagnySurMarne_charlesVanel/le-plateau-de-lhumour.png"
+  },
+  {
+    "date": "2027-01-21",
+    "time": "10h00",
+    "title": "Atelier mémoire",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/8e1b2671-e111-4925-b6d7-6e35ddbb4add/atelier-memoire",
+    "image_url": "https://collegien.fr/s/agenda/f5c150afbfbcef941def203e85cf40bc/gettyimages-179054467-1798627185-resize.jpg"
   },
   {
     "date": "2027-01-21",
@@ -928,6 +1298,16 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/7e66c05e-b10c-49ee-b5e0-eec8ea664d11/atelier-patchwork",
     "image_url": "https://collegien.fr/s/agenda/54fda78aa8a09b4d77b5aaec57b75028/gettyimages-682329536-1798470112-resize.jpg"
+  },
+  {
+    "date": "2027-01-22",
+    "time": "9h15",
+    "title": "Atelier culinaire séniors : repas briard",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/25728cd4-8a24-467f-aa68-e5e2cfaa6a45/ateliers-culinaires-seniors-repas-briard",
+    "image_url": "https://collegien.fr/s/agenda/133b3752e52bae42230364cb720f81f7/gettyimages-1392578669-1798618918-resize.jpg"
   },
   {
     "date": "2027-01-22",
@@ -988,16 +1368,6 @@
     "city": "Chelles",
     "source_url": "https://www.lescuizines.fr/events/cafe-concert-kepa/",
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/12/RNI-Films-IMG-175A6C40-2FDB-4E12-86EC-3A9BA3100B7B-250x250.jpeg"
-  },
-  {
-    "date": "2027-01-22",
-    "time": "21h00",
-    "title": "Bebe A Tout Prix",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/bebe-a-tout-prix/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/bb.png"
   },
   {
     "date": "2027-01-23",
@@ -1061,6 +1431,16 @@
   },
   {
     "date": "2027-01-25",
+    "time": "10h00",
+    "title": "Séance de yoga ludique",
+    "type": "atelier",
+    "venue": "Accueil de la Fabrique citoyenne",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/31080247-29cc-4dd2-8f52-ca9b9c6d3927/seance-de-yoga-ludique",
+    "image_url": "https://collegien.fr/s/agenda/731309c4bb223491a9f67eac5214fb2e/gettyimages-1267719707-1798557162-resize.jpg"
+  },
+  {
+    "date": "2027-01-25",
     "time": "16h00",
     "title": "Les cafés blabla",
     "type": "atelier",
@@ -1068,6 +1448,16 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/e92326f1-c8f2-4d70-87b8-edf79e9309f7/les-cafes-blabla",
     "image_url": "https://collegien.fr/s/agenda/ce47be4abd80ac324c645fd57a27fc73/gettyimages-2244547870-1798539690-resize.jpg"
+  },
+  {
+    "date": "2027-01-27",
+    "time": "15h00",
+    "title": "Les ateliers familles",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/6a45062d-170f-43d9-8d90-407eb6292a0e/les-ateliers-familles",
+    "image_url": "https://collegien.fr/s/agenda/7486cef2522ee03547cfb970a404a874/atelier-familles-1798555423-resize.jpg"
   },
   {
     "date": "2027-01-27",
@@ -1080,14 +1470,24 @@
     "image_url": "https://collegien.fr/s/agenda/2227d753dc18505031869d44673728e2/gettyimages-903445498-1798536683-resize.jpg"
   },
   {
-    "date": "2027-01-27",
-    "time": "21h00",
-    "title": "Daron Noir",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/daron-noir/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/Affiche-neutre_DaronNoir_2026-2.jpg"
+    "date": "2027-01-28",
+    "time": "19h00",
+    "title": "Soirée jeux de société",
+    "type": "atelier",
+    "venue": "Espace Part'âge - Résidence Intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/586d2033-a034-43ef-9f3a-17c73843d47b/soiree-jeux-de-societe",
+    "image_url": "https://collegien.fr/s/agenda/31c0c178a9fc26ffecffd8670e6d746d/gettyimages-1250594916-1798551106-resize.jpg"
+  },
+  {
+    "date": "2027-01-28",
+    "time": "10h00",
+    "title": "Atelier mémoire",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/c46daf87-f682-4e43-8610-3aa6339b0d43/atelier-memoire",
+    "image_url": "https://collegien.fr/s/agenda/687fd5c7e0142dfb2da70e5083b3c6a7/gettyimages-179054467-1798627230-resize.jpg"
   },
   {
     "date": "2027-01-28",
@@ -1148,16 +1548,6 @@
     "city": "Montévrain",
     "source_url": "https://www.billetweb.fr/millesime-appelez-moi-walt",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Walt.png"
-  },
-  {
-    "date": "2027-01-29",
-    "time": "21h00",
-    "title": "Amant Malgre Lui",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/amant-malgre-lui/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/IMG_7398-2.jpg"
   },
   {
     "date": "2027-01-30",
@@ -1230,26 +1620,6 @@
     "image_url": "https://collegien.fr/s/agenda/1160453108d3e537255e9f7b931f4e90/atelier-aquarelle-1798534309-resize.jpg"
   },
   {
-    "date": "2027-01-30",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-11/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-01-30",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-12/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
-  },
-  {
     "date": "2027-02-01",
     "time": "16h00",
     "title": "Les cafés blabla",
@@ -1311,6 +1681,16 @@
   },
   {
     "date": "2027-02-04",
+    "time": "10h00",
+    "title": "Atelier mémoire",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/19bc21d3-fdad-4a86-a621-372d0709373f/atelier-memoire",
+    "image_url": "https://collegien.fr/s/agenda/df83971673de5c8e71ca1e2645718dad/gettyimages-179054467-1798627287-resize.jpg"
+  },
+  {
+    "date": "2027-02-04",
     "time": "18h30",
     "title": "Atelier Quel Que Soit Le Nom Des Absent-E-S",
     "type": "atelier",
@@ -1338,16 +1718,6 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=770",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/770.gif"
-  },
-  {
-    "date": "2027-02-04",
-    "time": "21h00",
-    "title": "Mourad Le Coach",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/mourad-le-coach/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Capture-decran-2026-10-23-a-10.14.52.png"
   },
   {
     "date": "2027-02-05",
@@ -1381,13 +1751,13 @@
   },
   {
     "date": "2027-02-05",
-    "time": "21h00",
-    "title": "Baisers Coquillages Et Crustaces",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/baisers-coquillages-et-crustaces/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Baisers-coquillages-et-crustaces.jpg"
+    "time": "19h00",
+    "title": "Mieux comprendre les comportements de mon enfant et l'accompagner au quotidien",
+    "type": "atelier",
+    "venue": "Les ateliers de la Fabrique, 1er étage",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/854959ba-62ee-4722-9b3c-fc13e40f1053/mieux-comprendre-les-comportements-de-mon-enfant-et-laccompagner-au-quotidien",
+    "image_url": "https://collegien.fr/s/agenda/721e7285b298cde5b3d0c973ed8d7b63/gettyimages-1287395025-1798554210-resize.jpg"
   },
   {
     "date": "2027-02-06",
@@ -1440,14 +1810,14 @@
     "image_url": "images/coupvray_lAtmosphere/comedy-club-fevrier.jpg"
   },
   {
-    "date": "2027-02-06",
-    "time": "21h00",
-    "title": "Paris Comedy Club",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/paris-comedy-club-14/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/09/Capture-decran-2024-04-18-a-20.10.59-min.jpeg"
+    "date": "2027-02-08",
+    "time": "10h00",
+    "title": "Séance de yoga ludique",
+    "type": "atelier",
+    "venue": "Accueil de la Fabrique citoyenne",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/f2bf11fa-82d3-44ab-898f-524212af9367/seance-de-yoga-ludique",
+    "image_url": "https://collegien.fr/s/agenda/6b620aedfa4cf153467265629501dd61/gettyimages-1267719707-1798557249-resize.jpg"
   },
   {
     "date": "2027-02-08",
@@ -1461,13 +1831,33 @@
   },
   {
     "date": "2027-02-09",
-    "time": "21h00",
-    "title": "Djal Nouveau Spectacle En Rodage",
+    "time": "15h00",
+    "title": "Crêpes party !",
     "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/djal-nouveau-spectacle-en-rodage/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/40x60_DJAL_RODAGE_WEB1.jpg"
+    "venue": "Espace Part’âge Résidence Intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/82cfb827-648b-4ad3-a02d-e72cf8117742/crepes-party",
+    "image_url": "https://collegien.fr/s/agenda/9bd5ee6fe55aaeb673025dbcb8f939c1/gettyimages-1199864630-1798558188-resize.jpg"
+  },
+  {
+    "date": "2027-02-10",
+    "time": "15h00",
+    "title": "Les ateliers familles",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/9f7332df-be00-485f-9701-0dc013e72322/les-ateliers-familles",
+    "image_url": "https://collegien.fr/s/agenda/799de6d3dae4c924142cf245a1d7f703/atelier-familles-1798555528-resize.jpg"
+  },
+  {
+    "date": "2027-02-10",
+    "time": "15h00",
+    "title": "Atelier famille : spécial carnaval",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence Intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/e0ffda16-aaa6-4595-a10a-b111d3cb63bb/atelier-famille-special-carnaval",
+    "image_url": "https://collegien.fr/s/agenda/89d4402dc03d3b7318bbac10203034ab/gettyimages-2255925606-1798558555-resize.jpg"
   },
   {
     "date": "2027-02-10",
@@ -1480,14 +1870,14 @@
     "image_url": "https://collegien.fr/s/agenda/55d99a37b2e1badba7c8df4ccd506a88/gettyimages-903445498-1798536804-resize.jpg"
   },
   {
-    "date": "2027-02-10",
-    "time": "21h00",
-    "title": "Djal Nouveau Spectacle En Rodage",
+    "date": "2027-02-11",
+    "time": "10h00",
+    "title": "Initiation au djembé",
     "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/djal-nouveau-spectacle-en-rodage-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/40x60_DJAL_RODAGE_WEB1.jpg"
+    "venue": "Conservatoire de Marne et Gondoire à Collégien",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/bfb40977-018c-4781-81b2-e3139902e73e/initiation-au-djembe",
+    "image_url": "https://collegien.fr/s/agenda/e2eacaff46787bfeefcaa24cf35264c7/gettyimages-520808451-1798559035-resize.jpg"
   },
   {
     "date": "2027-02-11",
@@ -1500,24 +1890,14 @@
     "image_url": "images/lagnySurMarne_charlesVanel/giselle.png"
   },
   {
-    "date": "2027-02-13",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
+    "date": "2027-02-12",
+    "time": "",
+    "title": "Cernunnos Pagan Fest 2027 (jusqu'au 14/02)",
     "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-12/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-02-13",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-13/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+    "venue": "Ferme du Buisson",
+    "city": "Noisiel",
+    "source_url": "https://www.lafermedubuisson.com/fr/cernunnos-pagan-fest-2027",
+    "image_url": "https://medias.artishoc.coop/fdb/RXQLknmu1UJj1B--pypzgJPw1q4xxRr2G3re5qX9gG0/rs:fit:600:600:0/q:75/f:webp/plain/https://cdn.artishoc.coop/ec53d277-9e98-4ece-b328-281d642dc9cb/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik5EVXlOell4IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--138f2a6f93ac8401708bd7a388728ca62b73c664f62d04e5862ffea03881f240/35e4418cd824/cpf23-18-1-2-1.webp"
   },
   {
     "date": "2027-02-15",
@@ -1550,6 +1930,16 @@
     "image_url": "https://collegien.fr/s/agenda/99ef04eb612baf0e86671a5109e22154/gettyimages-903445498-1798536874-resize.jpg"
   },
   {
+    "date": "2027-02-17",
+    "time": "10h15",
+    "title": "Café numérique : La double authentification : protégez vos comptes en ligne",
+    "type": "atelier",
+    "venue": "Les ateliers de la Fabrique, 1er étage",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/77009dcc-113d-49fd-900d-1ca5a3400009/cafe-numerique-la-double-authentification-protegez-vos-comptes-en-ligne",
+    "image_url": "https://collegien.fr/s/agenda/f023559c6d59c04e3804209f573dbff9/gettyimages-2239964983-1798552084-resize.jpg"
+  },
+  {
     "date": "2027-02-18",
     "time": "19h30",
     "title": "Soirée concert (au bar)",
@@ -1560,14 +1950,24 @@
     "image_url": "images/generic/concert-bar.png"
   },
   {
-    "date": "2027-02-18",
-    "time": "21h00",
-    "title": "Nina Azoulai",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/nina-azoulai/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2025/05/nina_azoulai_1726823093-compressed.jpg"
+    "date": "2027-02-19",
+    "time": "14h30",
+    "title": "Après-midi jeux de société",
+    "type": "atelier",
+    "venue": "Espace Part'âge - Résidence Intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/a76b0e24-d896-455c-b4b9-5df786deaf01/apres-midi-jeux-de-societe",
+    "image_url": "https://collegien.fr/s/agenda/8d30aa96e72440759f74bd2306c1fa3d/gettyimages-1250594916-1798551242-resize.jpg"
+  },
+  {
+    "date": "2027-02-19",
+    "time": "9h15",
+    "title": "Atelier culinaire séniors : en route vers le Nord",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/1c2c4a58-f833-48a3-8a7c-c23ddfa9d2c4/atelier-culinaire-seniors-en-route-vers-le-nord",
+    "image_url": "https://collegien.fr/s/agenda/94b5bde6de888ddf9cde6748ad2523d1/gettyimages-2193200691-1798620072-resize.jpg"
   },
   {
     "date": "2027-02-19",
@@ -1621,6 +2021,16 @@
   },
   {
     "date": "2027-02-24",
+    "time": "15h00",
+    "title": "Les ateliers familles",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/b27549bf-239b-40b7-ae5b-8a9aa3851fd4/les-ateliers-familles",
+    "image_url": "https://collegien.fr/s/agenda/640258597cbc50037072712f964cf5d8/atelier-familles-1798555583-resize.jpg"
+  },
+  {
+    "date": "2027-02-24",
     "time": "18h30",
     "title": "Les paniers de l'AMAP de Rentilly",
     "type": "atelier",
@@ -1630,24 +2040,14 @@
     "image_url": "https://collegien.fr/s/agenda/9808ae38758804501ca3fc0697050e03/gettyimages-903445498-1798536953-resize.jpg"
   },
   {
-    "date": "2027-02-24",
-    "time": "09h30",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-23/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-02-24",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-25/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+    "date": "2027-02-25",
+    "time": "10h00",
+    "title": "Atelier mémoire",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/84ca10c1-575a-4cde-9585-f4115ed58a11/atelier-memoire",
+    "image_url": "https://collegien.fr/s/agenda/0d352b4d3a317e3eae221199fdb49651/gettyimages-179054467-1798627336-resize.jpg"
   },
   {
     "date": "2027-02-25",
@@ -1688,16 +2088,6 @@
     "city": "Montévrain",
     "source_url": "https://www.billetweb.fr/millesime-mahe",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Mahe.png"
-  },
-  {
-    "date": "2027-02-26",
-    "time": "21h00",
-    "title": "Nuit Divresse",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/nuit-divresse-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/vz-5f9b3215-a932-4cc8-9dd4-83b1290dc33a-1.jpeg"
   },
   {
     "date": "2027-02-27",
@@ -1771,23 +2161,13 @@
   },
   {
     "date": "2027-02-27",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
+    "time": "14h00",
+    "title": "Enquête numérique, saurez-vous déjouer les pièges ?",
     "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-13/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-02-27",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-14/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+    "venue": "Les ateliers de la Fabrique, 1er étage",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/fa26c8bc-914e-4793-adbe-93250a6abeff/enquete-numerique-saurez-vous-dejouer-les-pieges",
+    "image_url": "https://collegien.fr/s/agenda/563ca5e068bc78b807910338bb4d4279/gettyimages-2182057834-1798553746-resize.jpg"
   },
   {
     "date": "2027-02-28",
@@ -1798,6 +2178,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/lagnySurMarne_charlesVanel/deux-rien.png"
+  },
+  {
+    "date": "2027-03-03",
+    "time": "15h00",
+    "title": "Les ateliers familles",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/844bf23b-f464-45ac-9a08-74f56f52dc33/les-ateliers-familles",
+    "image_url": "https://collegien.fr/s/agenda/9ef2ed4b7fd2c810847ffa5fa85bce38/atelier-familles-1798555760-resize.jpg"
   },
   {
     "date": "2027-03-03",
@@ -1818,6 +2208,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/generic/standup-bar.png"
+  },
+  {
+    "date": "2027-03-04",
+    "time": "10h00",
+    "title": "Atelier mémoire",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/4cefd7ba-b33b-4074-8984-efa5d7d71077/atelier-memoire",
+    "image_url": "https://collegien.fr/s/agenda/6dfe08eda761bd321f8a9b239f6f4ec3/gettyimages-179054467-1798627390-resize.jpg"
   },
   {
     "date": "2027-03-04",
@@ -1858,16 +2258,6 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=772",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/772.gif"
-  },
-  {
-    "date": "2027-03-04",
-    "time": "21h00",
-    "title": "Ayrton Gomes Dans Ptit Con",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/ayrton-gomes-dans-ptit-con/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/11/be5b7eda-ab75-4535-be54-f5774051641a.webp"
   },
   {
     "date": "2027-03-05",
@@ -1918,16 +2308,6 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/2d519916-4fbf-4e79-8674-420cd1b89e9a/soiree-filles",
     "image_url": "https://collegien.fr/s/agenda/019f8b946a256d9357eadc5ace2c8678/gettyimages-2172739316-1798468459-resize.jpg"
-  },
-  {
-    "date": "2027-03-05",
-    "time": "21h00",
-    "title": "Lhomme Parfait Nexiste Pas",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/lhomme-parfait-nexiste-pas-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/06/hommeparfait.jpg"
   },
   {
     "date": "2027-03-06",
@@ -2001,6 +2381,16 @@
   },
   {
     "date": "2027-03-06",
+    "time": "11h00",
+    "title": "Les divergences parentales",
+    "type": "atelier",
+    "venue": "Les ateliers de la Fabrique, 1er étage",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/3875ffb4-adce-4631-a7e6-ede6e2a45e98/les-divergences-parentales",
+    "image_url": "https://collegien.fr/s/agenda/b08354f3688c4e4e8c52c207d7d5b8c3/gettyimages-1287395025-1798554303-resize.jpg"
+  },
+  {
+    "date": "2027-03-06",
     "time": "10h00",
     "title": "Le Grand Voyage",
     "type": "spectacle",
@@ -2020,6 +2410,16 @@
     "image_url": ""
   },
   {
+    "date": "2027-03-08",
+    "time": "14h00",
+    "title": "Atelier bienvenue à la retraite",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/4b61693e-94cd-4760-a04a-eed5757e70f7/atelier-bienvenue-a-la-retraite",
+    "image_url": "https://collegien.fr/s/agenda/c12706a7c6e8d6476c3d2b6ae0042a82/gettyimages-2292504347-1798627688-resize.jpg"
+  },
+  {
     "date": "2027-03-09",
     "time": "18h00",
     "title": "Atelier DIY* création de cosmétiques",
@@ -2028,6 +2428,16 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/ff742bb0-8a81-45ab-a661-6c2c499092d0/atelier-diy-creation-de-cosmetiques",
     "image_url": "https://collegien.fr/s/agenda/32cbf687880eb1674a07bf717761dd3a/gettyimages-1401301021-1798535325-resize.jpg"
+  },
+  {
+    "date": "2027-03-10",
+    "time": "15h00",
+    "title": "Les ateliers familles",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/fa790f8f-8b96-4b06-9eba-7df4f31ddd5a/les-ateliers-familles",
+    "image_url": "https://collegien.fr/s/agenda/211ed78fe91938b90f84a51944b08d5a/atelier-familles-1798556325-resize.jpg"
   },
   {
     "date": "2027-03-10",
@@ -2041,6 +2451,16 @@
   },
   {
     "date": "2027-03-11",
+    "time": "10h00",
+    "title": "Atelier mémoire",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/b774ee67-f9fa-43ae-b89a-4e611c18b7cc/atelier-memoire",
+    "image_url": "https://collegien.fr/s/agenda/907edb0aa6986220dbffb79a788596ee/gettyimages-179054467-1798627441-resize.jpg"
+  },
+  {
+    "date": "2027-03-11",
     "time": "20h30",
     "title": "Je suis",
     "type": "spectacle",
@@ -2048,16 +2468,6 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=774",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/774.gif"
-  },
-  {
-    "date": "2027-03-11",
-    "time": "21h00",
-    "title": "Leandre Dans Privilegie",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/leandre-dans-privilegie/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/03/LEANDRE-40x60-WEB-scaled.jpg"
   },
   {
     "date": "2027-03-12",
@@ -2068,6 +2478,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/lagnySurMarne_charlesVanel/le-destin-se-moque-des-choix.png"
+  },
+  {
+    "date": "2027-03-12",
+    "time": "14h30",
+    "title": "Après-midi jeux de société",
+    "type": "atelier",
+    "venue": "Espace Part'âge - Résidence Intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/1c7e00fb-4cac-4f02-8e27-abacfae5f1ef/apres-midi-jeux-de-societe",
+    "image_url": "https://collegien.fr/s/agenda/8832ae39136fb470b3fbbf9f47b4570d/gettyimages-1250594916-1798551346-resize.jpg"
   },
   {
     "date": "2027-03-12",
@@ -2098,16 +2518,6 @@
     "city": "Montévrain",
     "source_url": "https://billetterie-coeurdescene.tickandlive.com/reserver/lart-du-couple-70/159769",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Lart-du-couple.png"
-  },
-  {
-    "date": "2027-03-12",
-    "time": "21h00",
-    "title": "Les Faux Airs",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/les-faux-airs-2/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/06/AFFICHE_20250211_VDEF-scaled.jpg"
   },
   {
     "date": "2027-03-13",
@@ -2170,26 +2580,6 @@
     "image_url": "https://collegien.fr/s/agenda/a41b3bb3e6b050b6c9067c67f663b915/gettyimages-1426654597-1798534186-resize.jpg"
   },
   {
-    "date": "2027-03-13",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-14/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-03-13",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-15/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
-  },
-  {
     "date": "2027-03-14",
     "time": "11h00",
     "title": "Rémi - ma guitare à tiroirs",
@@ -2220,6 +2610,26 @@
     "image_url": "https://collegien.fr/s/agenda/c20a7ce2a627ba838cfbff082db35197/gettyimages-2244547870-1798549220-resize.jpg"
   },
   {
+    "date": "2027-03-15",
+    "time": "14h00",
+    "title": "Atelier bienvenue à la retraite",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/3aca74e5-f27b-4fc6-8da3-2346254906ad/atelier-bienvenue-a-la-retraite",
+    "image_url": "https://collegien.fr/s/agenda/c3d377d10b13f8b39bf1218a60fe77b1/gettyimages-2292504347-1798628005-resize.jpg"
+  },
+  {
+    "date": "2027-03-17",
+    "time": "15h00",
+    "title": "Les ateliers familles",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/35547867-7cc0-4a6f-a639-067c8e765945/les-ateliers-familles",
+    "image_url": "https://collegien.fr/s/agenda/d77e68596c15c53c2a33ad143739902d/atelier-familles-1798556389-resize.jpg"
+  },
+  {
     "date": "2027-03-17",
     "time": "18h30",
     "title": "Les paniers de l'AMAP de Rentilly",
@@ -2241,6 +2651,16 @@
   },
   {
     "date": "2027-03-18",
+    "time": "10h00",
+    "title": "Atelier mémoire",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/5c5fe697-81ed-4815-ab6c-6a8676dd6b8a/atelier-memoire",
+    "image_url": "https://collegien.fr/s/agenda/aac61539fd1fb209b44b9f9d0d8d28ac/gettyimages-179054467-1798627488-resize.jpg"
+  },
+  {
+    "date": "2027-03-18",
     "time": "14h30",
     "title": "Atelier patchwork",
     "type": "atelier",
@@ -2250,14 +2670,14 @@
     "image_url": "https://collegien.fr/s/agenda/35937e34256cf4e5b2f7da08871d2a0b/gettyimages-682329536-1798470479-resize.jpg"
   },
   {
-    "date": "2027-03-18",
-    "time": "21h00",
-    "title": "Big S",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/big-s/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/04/Affiche-neutre-BIG-S_story-insta-1.jpg"
+    "date": "2027-03-19",
+    "time": "9h15",
+    "title": "Atelier culinaire séniors : sous le signe du poisson",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/fc0ee065-cba9-4c54-a0d5-0bb5b4772d8e/atelier-culinaire-seniors-sous-le-signe-du-poisson",
+    "image_url": "https://collegien.fr/s/agenda/b0169350cd35566c47ba83c6ec1d6f82/gettyimages-1230001174-1798619754-resize.jpg"
   },
   {
     "date": "2027-03-19",
@@ -2310,16 +2730,6 @@
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/12/VOWSKI-©-ZOE-CASAS-bd-250x250.jpg"
   },
   {
-    "date": "2027-03-19",
-    "time": "21h00",
-    "title": "Merci Au Suivant",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/merci-au-suivant/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/05/mas-2-scaled.jpg"
-  },
-  {
     "date": "2027-03-20",
     "time": "9h30",
     "title": "Atelier oser sa voix : oser être soi, oser prendre sa place !",
@@ -2361,6 +2771,16 @@
   },
   {
     "date": "2027-03-20",
+    "time": "14h00",
+    "title": "Créer son film numérique",
+    "type": "spectacle",
+    "venue": "Les ateliers de la Fabrique, 1er étage",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/b2ee6777-4555-44f4-b582-76b7c234681e/creer-son-film-numerique",
+    "image_url": "https://collegien.fr/s/agenda/7f01c939761597f9b832694d4c381512/gettyimages-2223940718-1798553839-resize.jpg"
+  },
+  {
+    "date": "2027-03-20",
     "time": "",
     "title": "Salon du Luz'Art (expo, jusqu'au 03/04)",
     "type": "spectacle",
@@ -2380,6 +2800,16 @@
     "image_url": "https://collegien.fr/s/agenda/f4aa0dd960521e045ae2f20621fb4ee9/gettyimages-2244547870-1798549277-resize.jpg"
   },
   {
+    "date": "2027-03-22",
+    "time": "14h00",
+    "title": "Atelier bienvenue à la retraite",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/a5c246cf-2b19-4ba1-aa53-6d447879527d/atelier-bienvenue-a-la-retraite",
+    "image_url": "https://collegien.fr/s/agenda/12e086066892a311b752673a28583d3f/gettyimages-2292504347-1798628074-resize.jpg"
+  },
+  {
     "date": "2027-03-24",
     "time": "11h00",
     "title": "Comptines (1-3 ans)",
@@ -2388,6 +2818,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/generic/comptines.png"
+  },
+  {
+    "date": "2027-03-24",
+    "time": "15h00",
+    "title": "Les ateliers familles",
+    "type": "atelier",
+    "venue": "Espace Part’âge - Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/829e0a3e-18a6-4141-9b27-a60819c9b2a3/les-ateliers-familles",
+    "image_url": "https://collegien.fr/s/agenda/2ef248c04979d6b3a7b283ec3dc32cca/atelier-familles-1798556444-resize.jpg"
   },
   {
     "date": "2027-03-24",
@@ -2411,23 +2851,23 @@
   },
   {
     "date": "2027-03-24",
-    "time": "09h30",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-24/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
+    "time": "10h15",
+    "title": "Café numérique : Le cloud : comprendre et utiliser le stockage en ligne",
+    "type": "atelier",
+    "venue": "Les ateliers de la Fabrique, 1er étage",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/27a1ea29-31bd-45e4-86f0-27380d0e91c3/cafe-numerique-le-cloud-comprendre-et-utiliser-le-stockage-en-ligne",
+    "image_url": "https://collegien.fr/s/agenda/766e428d1e232bbdd58664b41346196c/gettyimages-2239964983-1798552280-resize.jpg"
   },
   {
-    "date": "2027-03-24",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-26/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
+    "date": "2027-03-25",
+    "time": "10h00",
+    "title": "Atelier mémoire",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/d488e3a3-4ea9-4328-987e-3b6a53ba7ea6/atelier-memoire",
+    "image_url": "https://collegien.fr/s/agenda/040a99f23e8960763e680041c601acab/gettyimages-179054467-1798627531-resize.jpg"
   },
   {
     "date": "2027-03-25",
@@ -2470,16 +2910,6 @@
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/09/2022_07_compresse-vieux-farka-tour-mona-sessions-at-mona-mona-foma-2023_52713224877_o-min-1-scaled-e1791469411787-250x250.jpg"
   },
   {
-    "date": "2027-03-26",
-    "time": "21h00",
-    "title": "Panik Sur La Hotline",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/panik-sur-la-hotline/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/10/Capture-decran-2026-02-25-a-13.27.54-1.png"
-  },
-  {
     "date": "2027-03-27",
     "time": "16h00",
     "title": "Contes en musique (4-6 ans)",
@@ -2520,26 +2950,6 @@
     "image_url": "https://collegien.fr/s/agenda/0afa92fc0f8a9cf051bf2961b06ac56b/gettyimages-1021156028-1798534034-resize.jpg"
   },
   {
-    "date": "2027-03-27",
-    "time": "10h00",
-    "title": "Eveil Musical De 0 A 36 Mois",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-de-0-a-36-mois-15/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-4.png"
-  },
-  {
-    "date": "2027-03-27",
-    "time": "11h45",
-    "title": "Eveil Musical 3 5 Ans",
-    "type": "spectacle",
-    "venue": "We Welcome",
-    "city": "Lagny-sur-Marne",
-    "source_url": "https://we-welcome.fr/reservation/eveil-musical-3-5-ans-16/",
-    "image_url": "https://we-welcome.fr/wp-content/uploads/2026/09/Eveil-musical-affiche-5.png"
-  },
-  {
     "date": "2027-03-28",
     "time": "17h00",
     "title": "Ciné-concert (Charlie Chaplin)",
@@ -2558,6 +2968,16 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/862a8508-fe2d-4d39-84c3-8413848dede8/les-cafes-blabla",
     "image_url": "https://collegien.fr/s/agenda/8051a3c40561002834e59d566b7430cf/gettyimages-2244547870-1798549335-resize.jpg"
+  },
+  {
+    "date": "2027-03-30",
+    "time": "9h30",
+    "title": "Atelier découverte de la nature",
+    "type": "atelier",
+    "venue": "Accueil de la Fabrique citoyenne",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/7f66c884-8132-4ce6-a93f-2b50947a0854/atelier-decouverte-de-la-nature",
+    "image_url": "https://collegien.fr/s/agenda/0aae0fede9a4d278e2f9a171e62fc76b/gettyimages-2228943274-1798557929-resize.jpg"
   },
   {
     "date": "2027-03-31",
@@ -2588,6 +3008,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/generic/standup-bar.png"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "10h00",
+    "title": "Atelier mémoire",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/26c072dd-ce2a-40f1-95b5-1168ed7bba77/atelier-memoire",
+    "image_url": "https://collegien.fr/s/agenda/85ae750ad1dbdc5c2703bcfe97e77152/gettyimages-179054467-1798627580-resize.jpg"
   },
   {
     "date": "2027-04-01",
@@ -2670,6 +3100,16 @@
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/12/LA-CARAVANE-PASSE-520-250x250.jpg"
   },
   {
+    "date": "2027-04-02",
+    "time": "19h00",
+    "title": "Collégien TV SHOW",
+    "type": "atelier",
+    "venue": "Maison communale Lucien Zmuda",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/e1c930aa-b045-49c1-8ed4-1a2c1c4c3b59/collegien-tv-show",
+    "image_url": "https://collegien.fr/s/agenda/1271a7029c9df08643b631b02cf9e116/gettyimages-1481243967-1798556981-resize.jpg"
+  },
+  {
     "date": "2027-04-03",
     "time": "14h00",
     "title": "Atelier répare-tout",
@@ -2710,6 +3150,16 @@
     "image_url": "https://www.file7.com/wmedias/original/OUAGA_2000-440x340.jpg"
   },
   {
+    "date": "2027-04-03",
+    "time": "11h00",
+    "title": "Apéro des parents",
+    "type": "atelier",
+    "venue": "Les ateliers de la Fabrique, 1er étage",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/bbc08ad0-0daa-4844-871f-e3ed51b2d74c/apero-des-parents",
+    "image_url": "https://collegien.fr/s/agenda/b59307fdacf7b2db12ec4bd5ca1caba8/gettyimages-1287395025-1798554549-resize.jpg"
+  },
+  {
     "date": "2027-04-04",
     "time": "14h30",
     "title": "Into The Woods",
@@ -2728,6 +3178,16 @@
     "city": "Collégien",
     "source_url": "https://collegien.fr/agenda/3d3d290e-03d4-4998-bd7c-deb1dad35014/les-cafes-blabla",
     "image_url": "https://collegien.fr/s/agenda/d9896106ca98d3d05b8cbdf4fd8b13a1/gettyimages-2244547870-1798549416-resize.jpg"
+  },
+  {
+    "date": "2027-04-05",
+    "time": "14h00",
+    "title": "Atelier bienvenue à la retraite",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/d95209a1-4e42-4516-844b-a6441aca59db/atelier-bienvenue-a-la-retraite",
+    "image_url": "https://collegien.fr/s/agenda/b6d67a24906e8a8541291882f81d31ca/gettyimages-2292504347-1798628287-resize.jpg"
   },
   {
     "date": "2027-04-07",
@@ -2910,6 +3370,16 @@
     "image_url": "https://collegien.fr/s/agenda/2d71b2ae158c7c5912cc0bbde2bb9d95/bandeau-site-starmania-05-1790937711-resize.jpg"
   },
   {
+    "date": "2027-04-26",
+    "time": "14h00",
+    "title": "Atelier bienvenue à la retraite",
+    "type": "atelier",
+    "venue": "Espace Part’âge Résidence intergénérationnelle",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/9ba4825c-06b9-42bd-934b-190fb30cf8e6/atelier-bienvenue-a-la-retraite",
+    "image_url": "https://collegien.fr/s/agenda/c5658c711ba9170700fc7d3ee3f63e40/gettyimages-2292504347-1798628339-resize.jpg"
+  },
+  {
     "date": "2027-04-28",
     "time": "18h30",
     "title": "Les paniers de l'AMAP de Rentilly",
@@ -3008,16 +3478,6 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": ""
-  },
-  {
-    "date": "2027-05-13",
-    "time": "10h00",
-    "title": "OKA",
-    "type": "spectacle",
-    "venue": "La Courée",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/d7657b3d-d17b-4209-9fbf-c218fc045ad3/oka",
-    "image_url": "https://collegien.fr/s/agenda/77edbe5f897a5dbcde49d31bec1537b8/bandeau-oka-11-cchristophe-raynaud-de-lage-1791040516-resize.jpg"
   },
   {
     "date": "2027-05-13",
@@ -3230,26 +3690,6 @@
     "image_url": "images/coupvray_lAtmosphere/lancelot.jpg"
   },
   {
-    "date": "2027-05-29",
-    "time": "20h45",
-    "title": "MADE IN FRANCE",
-    "type": "spectacle",
-    "venue": "La Courée",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/55f3e724-ccda-41fa-997a-e8558f97936c/made-in-france",
-    "image_url": "https://collegien.fr/s/agenda/a11ce019e96a4c60832eadd755a17a58/bandeau-site-made-in-france-marie-charbonnier-179-1790938633-resize.jpg"
-  },
-  {
-    "date": "2027-06-15",
-    "time": "",
-    "title": "LE ciel est à tout le monde, la terre aussi",
-    "type": "spectacle",
-    "venue": "La Courée",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/2917aa49-24c1-48df-830f-f3ea51dd6ca2/le-ciel-est-a-tout-le-monde-la-terre-aussi",
-    "image_url": "https://collegien.fr/s/agenda/2bd235c31c97855b7ef2dc8b414779af/bandeau-le-ciel-est-a-tout-le-monde-sand-1791387509-resize.jpg"
-  },
-  {
     "date": "2027-06-19",
     "time": "",
     "title": "Fête de la musique",
@@ -3268,16 +3708,6 @@
     "city": "Saint-Thibault-des-Vignes",
     "source_url": "https://www.saintthibaultdesvignes.fr/spectacles/theatre-cherie-jai-pris-le-pain/",
     "image_url": "https://www.saintthibaultdesvignes.fr/wp-content/uploads/2026/07/270626-CoteCourJardin-spectacle26-27_Affiche-scaled-470x705.png"
-  },
-  {
-    "date": "2027-07-03",
-    "time": "17h00",
-    "title": "SOIRÉe de clôture",
-    "type": "spectacle",
-    "venue": "La Courée",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/6f38e186-118e-4be5-bfa6-7e5becaadecd/soiree-de-cloture",
-    "image_url": "https://collegien.fr/s/agenda/2d95666e2649fcfc6e3af75e09f5adb9/paloma-colombe-01-bandeau-1791388468-resize.jpg"
   },
   {
     "date": "2027-08-30",

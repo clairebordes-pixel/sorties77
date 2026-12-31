@@ -520,16 +520,6 @@
     "image_url": ""
   },
   {
-    "date": "2026-10-03",
-    "time": "20h00",
-    "title": "PAR LA BILLETTERIE EN LIGNE Achetez vos billets sur Weezevent en quelques clics",
-    "type": "spectacle",
-    "venue": "Pôle culturel Michel-Legrand",
-    "city": "Noisiel",
-    "source_url": "https://my.weezevent.com/el-spectacolo ",
-    "image_url": ""
-  },
-  {
     "date": "2026-10-04",
     "time": "15h00",
     "title": "Mulan",
@@ -1368,6 +1358,16 @@
     "city": "Chelles",
     "source_url": "https://www.lescuizines.fr/events/cafe-concert-kepa/",
     "image_url": "https://www.lescuizines.fr/wp-content/uploads/2026/12/RNI-Films-IMG-175A6C40-2FDB-4E12-86EC-3A9BA3100B7B-250x250.jpeg"
+  },
+  {
+    "date": "2027-01-22",
+    "time": "19h00",
+    "title": "Atelier intergénérationnel : repas karaoké",
+    "type": "atelier",
+    "venue": "Maison communale Lucien Zmuda",
+    "city": "Collégien",
+    "source_url": "https://collegien.fr/agenda/c1f28a18-ff4f-48db-a4cf-383ca0c7cec1/atelier-intergenerationnel-repas-karaoke",
+    "image_url": "https://collegien.fr/s/agenda/f87522788a2be2d171666752f97ddebb/gettyimages-2250616928-1798644432-resize.jpg"
   },
   {
     "date": "2027-01-23",
@@ -3408,16 +3408,6 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/lagnySurMarne_charlesVanel/marius.png"
-  },
-  {
-    "date": "2027-04-30",
-    "time": "10h00",
-    "title": "F.A.I.L. (Fonce Avance Invincible loser)",
-    "type": "spectacle",
-    "venue": "La Courée",
-    "city": "Collégien",
-    "source_url": "https://collegien.fr/agenda/1eb679a1-b5bc-4144-8c67-8aeee95be7ca/fail-fonce-avance-invincible-loser",
-    "image_url": "https://collegien.fr/s/agenda/b1f62fa99de9f27a048344d55c5ef7a6/essai-christophe-raynaud-de-lage240215-rdl-0213-1791039791-resize.jpg"
   },
   {
     "date": "2027-04-30",

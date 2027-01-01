@@ -531,6 +531,16 @@
   },
   {
     "date": "2027-01-09",
+    "time": "18h00",
+    "title": "Esprits farceurs et féeriques",
+    "type": "concert",
+    "venue": "Ville de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/esprits-farceurs-et-feeriques-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/a/5/csm_Esprits_acd88b8131.jpg"
+  },
+  {
+    "date": "2027-01-09",
     "time": "21h00",
     "title": "L'invitation",
     "type": "spectacle",
@@ -538,6 +548,26 @@
     "city": "Serris",
     "source_url": "https://billetterie.seetickets.fr/l-invitation-ferme-des-communes-serris-09-janvier-2027-css5-velvilledeserris-pg101-ri11776225.html",
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/4/a/csm_l_invitation_image_HD_e1c70a08b9.jpg"
+  },
+  {
+    "date": "2027-01-10",
+    "time": "17h00",
+    "title": "Prélude",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/prelude-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/3/b/csm_20_660x440px_Prelude_5cb3a05aa5.png"
+  },
+  {
+    "date": "2027-01-13",
+    "time": "20h30",
+    "title": "My Comedy Hall",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/my-comedy-hall-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/3/6/csm_21_660x440px_COMEDY-HALL_67605702c4.png"
   },
   {
     "date": "2027-01-14",
@@ -548,6 +578,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/lagnySurMarne_charlesVanel/tristan-lopin.png"
+  },
+  {
+    "date": "2027-01-15",
+    "time": "20h30",
+    "title": "Sofia Belabbes - Ketchup Mayo",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/sofia-belabbes-ketchup-mayo-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/f/1/csm_22_660x440px_sofia-belabbes_f9ee09b6e3.png"
   },
   {
     "date": "2027-01-16",
@@ -570,6 +610,16 @@
     "image_url": "images/coupvray_lAtmosphere/et-si-cetait-elle.jpg"
   },
   {
+    "date": "2027-01-16",
+    "time": "20h30",
+    "title": "Paul de Saint Sernin",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/paul-de-saint-sernin-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/4/e/csm_23_660x440px_pauldesaintsernin_e67e849860.png"
+  },
+  {
     "date": "2027-01-21",
     "time": "20h30",
     "title": "Le Plateau de l'humour",
@@ -588,6 +638,16 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=767",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/767.gif"
+  },
+  {
+    "date": "2027-01-21",
+    "time": "20h30",
+    "title": "Sandrine Sarroche",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/sandrine-sarroche-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/c/d/csm_24_660x440px_SANDRINE-SARROCHE_a2e1c8d3f2.png"
   },
   {
     "date": "2027-01-22",
@@ -620,6 +680,26 @@
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Elles-pardonnent.png"
   },
   {
+    "date": "2027-01-24",
+    "time": "17h00",
+    "title": "Le Théâtre des 2 Ânes - Manu Tchao",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/le-theatre-des-2-anes-manu-tchao-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/0/b/csm_25_660x440px_MANUCIAO_eb8717d936.png"
+  },
+  {
+    "date": "2027-01-26",
+    "time": "20h30",
+    "title": "Blandine Lehout - La vie de ta mère",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/blandine-lehout-la-vie-de-ta-mere-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/5/6/csm_26_660x440px_BLANDINE-LEHOUT_4273a0da28.png"
+  },
+  {
     "date": "2027-01-28",
     "time": "19h00",
     "title": "Odyssée, la conférence musicale",
@@ -631,6 +711,16 @@
   },
   {
     "date": "2027-01-29",
+    "time": "20h00",
+    "title": "Collectif Stand Up 77 - Produits du terroir",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/collectif-stand-up-77-produits-du-terroir-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/d/5/csm_COLLECTIF-STAND-UP-77_9ecb847c3c.png"
+  },
+  {
+    "date": "2027-01-29",
     "time": "20h30",
     "title": "Appelez-moi Walt",
     "type": "spectacle",
@@ -638,6 +728,26 @@
     "city": "Montévrain",
     "source_url": "https://www.billetweb.fr/millesime-appelez-moi-walt",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Walt.png"
+  },
+  {
+    "date": "2027-01-30",
+    "time": "20h30",
+    "title": "Patson - Baltazar",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/patson-baltazar-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/f/a/csm_28_660x440px_PATSON_2c2b867193.png"
+  },
+  {
+    "date": "2027-01-31",
+    "time": "18h00",
+    "title": "Fantaisies sur Beethoven",
+    "type": "concert",
+    "venue": "Ville de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/fantaisies-sur-beethoven-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/3/f/csm_Fantaisies_b93c897787.jpg"
   },
   {
     "date": "2027-02-04",
@@ -658,6 +768,16 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=770",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/770.gif"
+  },
+  {
+    "date": "2027-02-04",
+    "time": "20h30",
+    "title": "L'Étranger",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/letranger-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/a/f/csm_29_660x440px_l_etranger_d232ec8ed4.png"
   },
   {
     "date": "2027-02-05",
@@ -710,6 +830,16 @@
     "image_url": "images/generic/comptines.png"
   },
   {
+    "date": "2027-02-24",
+    "time": "15h00",
+    "title": "Versant vivant",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/versant-vivant-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/e/6/csm_31_660x440px_VERSANT-VIVANT_f63ae80d5c.png"
+  },
+  {
     "date": "2027-02-25",
     "time": "20h30",
     "title": "Jean-Romuald, un garçon de son âge",
@@ -738,6 +868,16 @@
     "city": "Montévrain",
     "source_url": "https://www.billetweb.fr/millesime-mahe",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Mahe.png"
+  },
+  {
+    "date": "2027-02-26",
+    "time": "20h30",
+    "title": "Diane",
+    "type": "concert",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/diane-2",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/f/7/csm_31_660x440px_Diane_Marine-Viguier-copie_6185b48631.png"
   },
   {
     "date": "2027-02-27",
@@ -778,6 +918,26 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/lagnySurMarne_charlesVanel/deux-rien.png"
+  },
+  {
+    "date": "2027-02-28",
+    "time": "17h00",
+    "title": "Mur Mure",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/mur-mure-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/1/c/csm_33_660x440px_MUR-MURE_abe30c86c1.png"
+  },
+  {
+    "date": "2027-03-02",
+    "time": "20h30",
+    "title": "Gisèle Halimi, une farouche liberté",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/gisele-halimi-une-farouche-liberte-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/8/7/csm_33_660x440px_GISELE-HALIMI_2eee2b7059.png"
   },
   {
     "date": "2027-03-04",
@@ -841,6 +1001,16 @@
   },
   {
     "date": "2027-03-06",
+    "time": "20h30",
+    "title": "Un château de cartes",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/un-chateau-de-cartes-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/0/e/csm_660x440px_CHATEAU-DE-CARTE_8241dbc4a0.png"
+  },
+  {
+    "date": "2027-03-06",
     "time": "21h00",
     "title": "Léopold Lemarchand - Premier spectacle",
     "type": "spectacle",
@@ -848,6 +1018,16 @@
     "city": "Serris",
     "source_url": "https://www.fermedescommunes.fr/programmation-807/",
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/f/e/csm_40X60_LE__OPOLD_LEMARCHAND_RVB_NEUTRE_2524de2a63.jpg"
+  },
+  {
+    "date": "2027-03-10",
+    "time": "10h00",
+    "title": "Premiers printemps",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/premiers-printemps-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/d/4/csm_36_660x440px_PREMIERS-PRINTEMPS_dc2d4fd74f.png"
   },
   {
     "date": "2027-03-11",
@@ -878,6 +1058,16 @@
     "city": "Montévrain",
     "source_url": "https://billetterie-coeurdescene.tickandlive.com/reserver/lart-du-couple-70/159769",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Lart-du-couple.png"
+  },
+  {
+    "date": "2027-03-13",
+    "time": "20h30",
+    "title": "Moun Bakannal",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/moun-bakannal-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/2/8/csm_660x440px_MOUN-BAKANNAL_19c6855aba.png"
   },
   {
     "date": "2027-03-14",
@@ -941,6 +1131,16 @@
   },
   {
     "date": "2027-03-20",
+    "time": "20h30",
+    "title": "Trafic Parade",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/trafic-parade-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/4/7/csm_38_660x440px_traffic-paragde_dfef034b51.png"
+  },
+  {
+    "date": "2027-03-20",
     "time": "21h00",
     "title": "Du charbon dans les veines",
     "type": "spectacle",
@@ -948,6 +1148,16 @@
     "city": "Serris",
     "source_url": "https://billetterie.seetickets.fr/du-charbon-dans-les-veines-ferme-des-communes-serris-20-mars-2027-css5-velvilledeserris-pg101-ri11776247.html",
     "image_url": "https://www.fermedescommunes.fr/fileadmin/_processed_/0/e/csm_AFF-CHARBON-TOURNE__E-molie__reweb_9e397d66da.jpg"
+  },
+  {
+    "date": "2027-03-23",
+    "time": "20h30",
+    "title": "Gahugu Gato (Petit Pays)",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/gahugu-gato-petit-pays-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/4/2/csm_660x440px_PETIT-PAYS_009d783dc8.png"
   },
   {
     "date": "2027-03-24",
@@ -1001,6 +1211,16 @@
   },
   {
     "date": "2027-04-01",
+    "time": "19h00",
+    "title": "Cendrillon - Drôle d'oiseau",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/cendrillon-drole-doiseau-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/2/9/csm_660x440px_CENDRILLON_6cae7943f4.png"
+  },
+  {
+    "date": "2027-04-01",
     "time": "19h30",
     "title": "Soirée stand-up (au bar)",
     "type": "spectacle",
@@ -1008,6 +1228,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/generic/standup-bar.png"
+  },
+  {
+    "date": "2027-04-02",
+    "time": "20h00",
+    "title": "Qui es-tu Fantômas ?",
+    "type": "concert",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/qui-es-tu-fantomas-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/f/b/csm_42_660x440px_Fantomas-1-_c_-Gaumont-copie_36bcbc72ab.png"
   },
   {
     "date": "2027-04-02",
@@ -1050,6 +1280,16 @@
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Zack-et-Stan.png"
   },
   {
+    "date": "2027-04-20",
+    "time": "20h30",
+    "title": "Blandine Lehout - La vie de ta mère",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/blandine-lehout-la-vie-de-ta-mere-2",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/5/6/csm_26_660x440px_BLANDINE-LEHOUT_4273a0da28.png"
+  },
+  {
     "date": "2027-04-22",
     "time": "20h30",
     "title": "Juste Irena",
@@ -1058,6 +1298,16 @@
     "city": "Lagny-sur-Marne",
     "source_url": "https://esp-charlesvanel.notre-billetterie.com/billets?kld=2627",
     "image_url": "images/lagnySurMarne_charlesVanel/juste-irena.png"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "20h30",
+    "title": "Bérénice",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/berenice-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/9/1/csm_43_660x440px_Berenice_b64f87568b.png"
   },
   {
     "date": "2027-04-23",
@@ -1088,6 +1338,16 @@
     "city": "Montévrain",
     "source_url": "https://billetterie-coeurdescene.tickandlive.com/reserver/laffaire-est-dans-le-sac-9/159767",
     "image_url": "https://www.montevrain.fr/app/uploads/2026/06/Laffaire-est-dans-le-sac.png"
+  },
+  {
+    "date": "2027-04-24",
+    "time": "20h30",
+    "title": "Mathieu Stepson",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/mathieu-stepson-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/c/f/csm_44_660x440px_MathieuStepson1_c_-kathelyneBasleOK-copie_9e1a273e3d.png"
   },
   {
     "date": "2027-04-24",
@@ -1128,6 +1388,26 @@
     "city": "Coulommiers",
     "source_url": "https://indiv.themisweb.fr/0105/fChoixSeanceWidget.aspx?idstructure=0105&EventId=778",
     "image_url": "https://indiv.themisweb.fr/files/0105/INDIV/images/manifestations/778.gif"
+  },
+  {
+    "date": "2027-04-30",
+    "time": "20h30",
+    "title": "Mister James et les toiles fantastiques",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/mister-james-et-les-toiles-fantastiques-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/8/e/csm_45_660x440px_Mister-James---Ailes-Horizontal-copie_0b6989a9fb.png"
+  },
+  {
+    "date": "2027-05-04",
+    "time": "20h00",
+    "title": "Junior Ballet de l'Opéra national de Paris",
+    "type": "spectacle",
+    "venue": "Théâtre de Meaux",
+    "city": "Meaux",
+    "source_url": "https://www.ville-meaux.fr/mes-sorties-et-evenements/junior-ballet-de-lopera-national-de-paris-1",
+    "image_url": "https://www.ville-meaux.fr/fileadmin/_processed_/0/5/csm_660x440px_JUNIOR-BALLET_6046c11948.png"
   },
   {
     "date": "2027-05-05",
